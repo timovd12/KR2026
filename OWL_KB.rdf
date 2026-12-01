@@ -98,6 +98,25 @@
     
 
 
+    <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#CoastalCountry -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#CoastalCountry">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Continent -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Continent">
@@ -110,13 +129,130 @@
 
     <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country -->
 
-    <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+    <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#locatedOn"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Europe"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUExternalBorderCountry -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUExternalBorderCountry">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUMember"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders"/>
+                        <owl:someValuesFrom>
+                            <owl:Class>
+                                <owl:intersectionOf rdf:parseType="Collection">
+                                    <rdf:Description rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+                                    <owl:Class>
+                                        <owl:complementOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUMember"/>
+                                    </owl:Class>
+                                </owl:intersectionOf>
+                            </owl:Class>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUMember -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUMember">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EurozoneMember -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EurozoneMember">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+    </owl:Class>
     
 
 
     <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Island_Country -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Island_Country">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#LandlockedCountry -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#LandlockedCountry">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn"/>
+                        <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATOMember -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATOMember">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
     </owl:Class>
     
@@ -128,9 +264,48 @@
     
 
 
+    <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#SchengenMember -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#SchengenMember">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea"/>
+    
+
+
+    <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#TransContinentalCountry -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#TransContinentalCountry">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#locatedOn"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Continent"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+    </owl:Class>
     
 
 
@@ -157,6 +332,8 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Albania">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Adriatic_Sea"/>
+        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO"/>
     </owl:NamedIndividual>
     
@@ -166,6 +343,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Amsterdam">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#City"/>
+        <KB:cityIn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands"/>
     </owl:NamedIndividual>
     
 
@@ -174,8 +352,6 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Andorra">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
-        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Adriatic_Sea"/>
-        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone"/>
     </owl:NamedIndividual>
     
@@ -185,6 +361,14 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Asia">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Continent"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean">
+        <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea"/>
     </owl:NamedIndividual>
     
 
@@ -275,7 +459,7 @@
     <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Cyprus -->
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Cyprus">
-        <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Island_Country"/>
         <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone"/>
@@ -348,6 +532,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean"/>
         <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea"/>
         <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU"/>
@@ -362,6 +547,8 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea"/>
+        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO"/>
@@ -398,6 +585,10 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Iceland">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Island_Country"/>
+        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean"/>
+        <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO"/>
+        <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area"/>
     </owl:NamedIndividual>
     
 
@@ -406,6 +597,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ireland">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone"/>
     </owl:NamedIndividual>
@@ -416,6 +608,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Istanbul">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#City"/>
+        <KB:cityIn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Turkey"/>
     </owl:NamedIndividual>
     
 
@@ -520,6 +713,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Malta">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Island_Country"/>
         <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone"/>
@@ -594,6 +788,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Norway">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean"/>
         <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area"/>
@@ -617,6 +812,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Portugal">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO"/>
@@ -643,6 +839,7 @@
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
         <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea"/>
         <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Black_Sea"/>
+        <KB:locatedOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Asia"/>
     </owl:NamedIndividual>
     
 
@@ -660,8 +857,6 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization"/>
-        <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO"/>
-        <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area"/>
     </owl:NamedIndividual>
     
 
@@ -681,6 +876,7 @@
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO"/>
+        <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area"/>
     </owl:NamedIndividual>
     
 
@@ -702,6 +898,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean"/>
         <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone"/>
@@ -715,6 +912,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Strasbourg">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#City"/>
+        <KB:cityIn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France"/>
     </owl:NamedIndividual>
     
 
@@ -746,6 +944,7 @@
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
         <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Black_Sea"/>
         <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea"/>
+        <KB:locatedOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Asia"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO"/>
     </owl:NamedIndividual>
     
@@ -764,6 +963,7 @@
 
     <owl:NamedIndividual rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#United_Kingdom">
         <rdf:type rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean"/>
         <KB:hasCoastOn rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea"/>
         <KB:memberOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO"/>
     </owl:NamedIndividual>
