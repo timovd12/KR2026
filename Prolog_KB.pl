@@ -1,1346 +1,394 @@
-rdf('N5d3906dccfed4510ad5b1d04ad4325eb', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Black_Sea'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('N548196a273f0469d974d2ee4b7af81ad', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nd22280adbf7046cdac2b1b46184ac92b').
-rdf('N781b34bfb47244129c6b40f5457f037d', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N694b260cc23e4a0db5a781138c695789').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EurozoneMember'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nf15d694c769947fa9c4abc6fd03fe233', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N2995b1aad5844b43b7c66ca9e97aa5d9').
-rdf('N5ba46b8112924eb19364e1b4d96d9a08', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Nec4de0aa965c4239b02db32c67aab49a', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Macedonia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Nf3ffe3b2fac449eeb702367a761085c1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia')).
-rdf('N837bad551fff4c4ca0756486d01587c9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N16a571e41d63415c8f8ee91132ebb948').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kosovo'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N7ec09134aee94f1bb72ca895bffa9397', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nd9fc161ee63a49a6baae291d8eea4dc9').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasMember'), resource('http://www.w3.org/2000/01/rdf-schema#domain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('Ne5898a8f85dd40b5bc620b9995a3d553', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N810394954a6149e5b7f95eb59f3233f1').
-rdf('N36d6d95bcb8441f1b4ab13437d177669', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N34fa00fc352b434a9ffba807daef5c5c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N8ff4a13f36534770a6f90d426c369b4c').
-rdf('N42f3d08534e9409ebb8beaf77a452bc6', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('Nfda607c778fa4794840ff9b1d754f1fb', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nd2d4537bd79d4aaa87a00d164b72267f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Na1d39b3c510e4aac82a11c937ed7dea3', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N28bfca1a8d144b469a62ad12984a54e9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nf5dc9f5fa89045bc9fe2c11c63708869').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Cyprus'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Island_Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Andorra'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Ncb119b7f0fc940e4ad380f1c9acf60c7', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nc117b9c636bf4ccfa73ed8ae47757df4').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belarus'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia')).
-rdf('N8d0fb93975a74dd58b771845a522a18b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N3fbf660639f24f3590586d3fefa450a5', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('Na42d4ef6738142b18b12ac34b261dba5', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N23bbb743210a41ff8fd3a329cf53c532').
-rdf('N136de460caa24102b0cc9c4427af05c4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Ne28e411f7c144a8ebbb49b177c2acde7', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Nb5bd6dc6cf3147a0adac02ab02549d40').
-rdf('Nc806a0ddefd8457ea8f25589fce5ae8c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Nfb9b3b9a8f084beca6ca366dd8b2f2bf', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N49a413dc29974d288e79a7eee0cfca72').
-rdf('N5179effbf3f24c66bb80dd6b4dc4ff4d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N83269c91c6574dde9553bf272e641dc3').
-rdf('Nd3ecc11e32c74e4cade70698531c95fe', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Cyprus'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea')).
-rdf('N3fbf660639f24f3590586d3fefa450a5', resource('http://www.w3.org/2002/07/owl#hasValue'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N7dbff45f83df47caa49b78c9a042d9fd', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N65a7a9840a194bb0ab3ac57b03dcb090', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Nadbc01f79c7940d4986e885a6ae53707', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kosovo')).
-rdf('N84a4ed0d31384af39a6fba4b364cd235', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Nf1b08f4e5c5548a19ee9006914b72df6', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Nd18dd89f86d947b88781aaa3cb751344', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N24329a65ea5841a2bfe74f74dda72d76').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Macedonia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N59ac29b088f44ec59c1cae4409b4046c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nd6aefe105cf5429ea4507a34921fa7ca', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N30f84a4f53354394a977614f48e0eabe', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N4f5a21e47ab145c6b70d7167a929627b', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ukraine')).
-rdf('N1bf5de0691c44622ac6c43c8ca8ca4be', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Malta'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Island_Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUMember'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'N10cb01669caa4971a8265a355bfabe25').
-rdf('N42f3d08534e9409ebb8beaf77a452bc6', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N69651027851c4250969437665ac724f8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N5fa04bf040ea407f9cf803a3f15589bc', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N69651027851c4250969437665ac724f8', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Malta'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea')).
-rdf('Nd5e6ce295df8483e8a013aee35036d23', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N96226538bde74aaba4f6ee83893453a9').
-rdf('N0acc05583e034076a7db3b334bdb31a1', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N089ba505984246efa624f1da763e474b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Istanbul')).
-rdf('N3debe5c912514271a577683e71c9af54', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('Ne9c1bc4d190249aca9f270aa56887cc3', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N9119b1ad7b3441e1840339fe183c8e73', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nd6aefe105cf5429ea4507a34921fa7ca').
-rdf('N1e95216ff0634faaa3261a13c07a3491', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Nf6fb8d0d6677471587d5c96a8df0da28', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Ncf2ae0ec03994f71ae1e2273d7fa9e92', resource('http://www.w3.org/2002/07/owl#complementOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATOMember')).
-rdf('N5e186caa8ef245dabecbdeaf60d10014', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#MultiSeaCountry'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Luxembourg'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N8a55d706d66f4ca09b9fc85c1302c04d').
-rdf('N7e3ce6b68b404e599bd44157b62bdb3e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'Na3616f1d2978401f878390c26d4d1531').
-rdf('N227b353b52c744cab427c4431e1eca86', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Nf15d694c769947fa9c4abc6fd03fe233').
-rdf('N44aee63417394badaaf698c0d18b7d3b', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Luxembourg')).
-rdf('N53957dacd3d94887adf85acbd8b604ed', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N2eb1f9da884b42f0b4e44ca457d5b226').
-rdf('Ne25924878ecb4c70a9c6f789971924ac', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ncb119b7f0fc940e4ad380f1c9acf60c7').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('Ndb2a9ef2fffd446c969b9b0f4916a4b8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N41237f91411b4ba2b96508752c9a7410', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N8cd4c37dce494a9c8059b0902e3cfac8').
-rdf('N5d3906dccfed4510ad5b1d04ad4325eb', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N964d376247264b5ebe1b382d82b5a328', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nbcc5959a5493483c8173c76f4db6d3b5', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Luxembourg')).
-rdf('Nb363a6860f824f749268efd377835f9d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N3287abe9c5124717b23f2dbe614ff04f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ncf3ab63ffd7d46818dfbc4059e17061c').
-rdf('N783d8409784f45cab4b6b5a420bbb647', resource('http://www.w3.org/2002/07/owl#someValuesFrom'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Switzerland')).
-rdf('Nd3c1725f708943a39a617d0ed6391cf3', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N3debe5c912514271a577683e71c9af54', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nce14d75676124694aab50d64d559fb06', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('N9799002a1af244e6a30088d39efdcb86', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N1a4721618a3346b282c655a6dd4e3b1f', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Moldova'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N0acc05583e034076a7db3b334bdb31a1').
-rdf('Nd22280adbf7046cdac2b1b46184ac92b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Portugal')).
-rdf('N3cba5382e3e34254885960a1e06a878a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N85b5404c51a84b93b4e7da1af8a19814').
-rdf('Ne9c1bc4d190249aca9f270aa56887cc3', resource('http://www.w3.org/2002/07/owl#hasValue'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Naba5331fa1274f69837c861db7731f57', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N02b1f02867ed427aad4778459eca76fa').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Na61398cfd00c46179d09c3e4adbff8b9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N94f6c5d448ec494281f31a3c60c67848').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Czech_Republic'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Liechtenstein'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N68a6e1b6568d4fb4b664f93a9cb328c6', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N86de7fa4655c4dddaa4b94728d7e2b54').
-rdf('N3c0fd1bdd85e49de83eebd6cf7f971a6', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Luxembourg'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean')).
-rdf('Nbcc8f83366f848f68d75868d22d24aac', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nc5fe2bd4ba984d5bbd816f65dc6d1780').
-rdf('N7b9bdd84db324f4c955301cb99ef0d60', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#SchengenMember'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia')).
-rdf('N2833099e21d8473695620c48836af858', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Cyprus'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N49c1aadb1a75419dbed61f62b59e1046', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('N4f5a21e47ab145c6b70d7167a929627b', resource('http://www.w3.org/2002/07/owl#minQualifiedCardinality'), literal('2')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Czech_Republic'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N189d718612bf456bb2665fff148ee76c', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N59f993f1647e49bf8aceea1f8942e3bc').
-rdf('Nb594a654c7c1445eb8ec3c40eeaa033e', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N65db95a8a5f9482bb5cb38ef73af6bbf').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#San_Marino'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N30f84a4f53354394a977614f48e0eabe').
-rdf('Na1d39b3c510e4aac82a11c937ed7dea3', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Montenegro'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N818b3f83e3f34e4c8d8d1ccaa7a0a182', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nab213aee65c0415393271ffb5b759ec4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Na6e8b36bf8c547238644c86d5f1cbe95').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Monaco'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Malta'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Island_Country'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N15c3dd7afc1c44d0a8ce5635834b12e9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N0d9b14f1a5fd47bd92cfc660b649f23c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary')).
-rdf('Nd6aefe105cf5429ea4507a34921fa7ca', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Nfa869290865948bb804238e5fa1ebfc5').
-rdf('Nc03046ce93a044d9a3ff584e42fbf5ea', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Ne457a4d44774448895427b5876822f73', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N4cbec48348c34ecda226a50bd704a3d4').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Czech_Republic'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nfb9b3b9a8f084beca6ca366dd8b2f2bf').
-rdf('Nfb7a8f1235e040739eb98b8e7cda97b7', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('N214e50c1e1194274a0a6298028c5c387', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N0c085e6cf53b4cb4b8a83982c8f32847').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATOMember'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Czech_Republic'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nffebd0c3b91a4adcbf30cc5cd0eaa830').
-rdf('N8a8d0954cd07405cb5390fe664352c67', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N99ed465169a147fda3698ca0a568db16').
-rdf('N1ebf016758c04751899927dad0384546', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N6ace18b789f14e3983805339965077f3', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N1b81751e4df04007b3319143a8ad60b9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Na4d2f789e873413ca1608fc8a9f96e18').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bosnia_and_Herzegovina'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Adriatic_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Portugal'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Ndd0707168ea341b68578e275c95e3724', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N028af037acd548d1b98cd9f59dc7e0eb').
-rdf('N68b74e46435b4a6298d444ec777d27b3', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Turkey')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N036a9ffcef414a65b75216cdd016980d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#SchengenMember')).
-rdf('N3287abe9c5124717b23f2dbe614ff04f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nfdd9b634a9b14e6e8b2bbadf14c08a17', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N7d822d49656d49d38594253dfa7a5ec1').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Portugal'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N76b68061c63d44e299d29b48cf4176f5', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nf6fb8d0d6677471587d5c96a8df0da28').
-rdf('Nbd6cdc2df90e4b6da562745b4b50d468', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'Nfdd9b634a9b14e6e8b2bbadf14c08a17').
-rdf('Na2ab7e01675b46e186b7f7f512c36e06', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUMember')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Estonia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Moldova'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania')).
-rdf('N16a571e41d63415c8f8ee91132ebb948', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'Ned6c2ae9b66b45faa8361889c67b1fe2').
-rdf('Nb59e2775eae34524919303a567e0b999', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Na7e18d6ec3b4423aacce12e89be39f72', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N40f15c2a9e24433789fb368387b73aab', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Estonia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#cityIn'), resource('http://www.w3.org/2000/01/rdf-schema#domain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#City')).
-rdf('N4f7b288eaaf54fb08e921806d8cd6baa', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Na416d6b20ea64411a728df23ff2b3c7a').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Liechtenstein'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#SchengenNotEU'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N4ab3f544f40142a08d2cf2c616f4b7f5', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N3697c55d84db4a55866fa3878458e6d6').
-rdf('N1b81751e4df04007b3319143a8ad60b9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Continent')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Turkey'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N3d566c9de4a045bc9b3b019f17b4533f').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Liechtenstein'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N36d6d95bcb8441f1b4ab13437d177669').
-rdf('Nbd6cdc2df90e4b6da562745b4b50d468', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_Denmark'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Nee335cd20f2e413b863856fd58437497', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('Nc806a0ddefd8457ea8f25589fce5ae8c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nb363a6860f824f749268efd377835f9d').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#CoastalCountry'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'N96df123915184a05b7b80ee01523a692').
-rdf('N5ba46b8112924eb19364e1b4d96d9a08', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Naba5331fa1274f69837c861db7731f57').
-rdf('Na6db81fea03d4e1e9c38bc8bea82d859', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N8a8d0954cd07405cb5390fe664352c67').
-rdf('N30f84a4f53354394a977614f48e0eabe', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N6523107bf96040e39cfe18731629c0b7').
-rdf('N810394954a6149e5b7f95eb59f3233f1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nfda62f860f2747619c2e54db4e31e2fd').
-rdf('N4ab3f544f40142a08d2cf2c616f4b7f5', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N1ed53649e5ba4cd69991aa673bdf6816', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Nf1b08f4e5c5548a19ee9006914b72df6', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Ncf3ab63ffd7d46818dfbc4059e17061c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N5a9b7ce445dd49bfbdfcefdbc76b0b5a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nbbfdbd21b5604efdbc758a75679c0632').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Amsterdam'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#cityIn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N781b34bfb47244129c6b40f5457f037d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nd3c1725f708943a39a617d0ed6391cf3', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Turkey'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Portugal'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Norway'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sweden')).
-rdf('Nc117b9c636bf4ccfa73ed8ae47757df4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Finland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sweden')).
-rdf('N0acc05583e034076a7db3b334bdb31a1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#San_Marino'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N6d540f33935a4dedb4bc6c0aa01227fe').
-rdf('N1fc49afe53cd4df1a92c98bbecc63ad8', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N5e186caa8ef245dabecbdeaf60d10014', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N5b34ed4e2b364402a2a8496ad03aaa6b').
-rdf('Nfa869290865948bb804238e5fa1ebfc5', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Nb9798748c33b41b9af1720f76b522744').
-rdf('N337edc12f8b442b2a9e1344f7e2d0c55', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N5dc91177e1b44551a8b09767f3640057').
-rdf('Nd4527f22147a44de8af73e93dbabfb9e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N3b60eab679554afea951e58e441ffa01').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Czech_Republic'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany')).
-rdf('N68928bdaaec740898d900f971eaedf13', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N8a55d706d66f4ca09b9fc85c1302c04d', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N64b464c48ee04a86a338f309468bf61d').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#City'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nec4de0aa965c4239b02db32c67aab49a', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('Nf2c560162dac4f4aafbad3c109f16573', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania')).
-rdf('Na4d2f789e873413ca1608fc8a9f96e18', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#locatedOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Asia')).
-rdf('Neeb618b2d61c45f5b11dd0c7d4aa9c7c', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kosovo'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Montenegro')).
-rdf('Nb5bd6dc6cf3147a0adac02ab02549d40', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N6fbdf28fb4454d07a2e9f20978978f60').
-rdf('Nb594a654c7c1445eb8ec3c40eeaa033e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N1d1b3a3fe591487d921db942c905abdf', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N2995b1aad5844b43b7c66ca9e97aa5d9', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N80a8a7bbb82f4f9390f731215897678e', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N214e50c1e1194274a0a6298028c5c387', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Nfb1478a27ee348e8bfcf4050e055ddc3', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N3d566c9de4a045bc9b3b019f17b4533f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#BlackSeaCountry'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('N5097d252473f4e689aba200e7f0967d2', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sweden'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nab2c4d4fac1d4a42adda6f433f5d3ebb').
-rdf('Ncf2bc6b813e84ae6b082d0bea8be5d5c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Iceland')).
-rdf('Ndd9735072e324ad49669437dd1679784', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N6fead07bfaa646fdba8fc6f25bedb764').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Norway'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N328c8ce7180b489cae3a2a9312905803', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Finland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#MultiSeaCountry'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'Nf475ddf0766d44729b32f9a446a43fbc').
-rdf('Nd02e46d632de4b6f8b03eabfb6aee4e6', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N53957dacd3d94887adf85acbd8b604ed').
-rdf('Ndd9735072e324ad49669437dd1679784', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nce14d75676124694aab50d64d559fb06', resource('http://www.w3.org/2002/07/owl#someValuesFrom'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Europe'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Continent')).
-rdf('N189d718612bf456bb2665fff148ee76c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.w3.org/2000/01/rdf-schema#domain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Montenegro')).
-rdf('N4eef4581ee534bf0a945ca2344a5fb6d', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'N1966ea32eb7641a09a78f87e63e9a919').
-rdf('Neeb618b2d61c45f5b11dd0c7d4aa9c7c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nfa869290865948bb804238e5fa1ebfc5', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N45bea3a778774036b4361395d601e862', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N4bdf4b8838c24edc9230c83d0422111f').
-rdf('N8cd4c37dce494a9c8059b0902e3cfac8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nf2c560162dac4f4aafbad3c109f16573').
-rdf('Nfdd9b634a9b14e6e8b2bbadf14c08a17', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#LandlockedCountry')).
-rdf('Nbbfdbd21b5604efdbc758a75679c0632', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nc8c37ea7c5e040df8fb36625296acfef').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N05db543f8e21452092bba805b2e025cb', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N57e1497b6cc7447f947d8f737afd4d67').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#LandlockedCountry'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N36d6d95bcb8441f1b4ab13437d177669', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N3c2919fceab64594a4cfb69be8ae7342', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ukraine')).
-rdf('Na2cef92b39dd4785bdef9a9a01ea0a97', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('N4f7b288eaaf54fb08e921806d8cd6baa', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Macedonia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Neeb618b2d61c45f5b11dd0c7d4aa9c7c').
-rdf('Na09b1f7b9d9d4bceaeda9f10ec45fe3c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Nfb7a8f1235e040739eb98b8e7cda97b7', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#cityInOrganization'), resource('http://www.w3.org/2000/01/rdf-schema#range'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('N6523107bf96040e39cfe18731629c0b7', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N87d404c6afa446c3a53200fe8490f01d').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ukraine')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N5dc91177e1b44551a8b09767f3640057', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUExternalBorderCountry'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'N7ef828f5f0e74d5da2d2ef74a5eefaea').
-rdf('N6523107bf96040e39cfe18731629c0b7', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('Nd2d4537bd79d4aaa87a00d164b72267f', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N049020c918384bb8a161903ba0cdf548').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kosovo'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N2c11a5cd351f45f69e477f6f6a1a22ac', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N8846b378384b41b497f52d8f856418fa').
-rdf('N49a413dc29974d288e79a7eee0cfca72', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N3b57adee5b054b6791627d6417bba684').
-rdf('N5ba46b8112924eb19364e1b4d96d9a08', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N7b9bdd84db324f4c955301cb99ef0d60', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N0c6bde144afb457ab6efbf61625ef142').
-rdf('N8d0fb93975a74dd58b771845a522a18b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N1fc15504e1964e339017d84cf92f8fd8').
-rdf('N3239deb8338c47ff9dbe0877721b055f', resource('http://www.w3.org/2002/07/owl#hasValue'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N68928bdaaec740898d900f971eaedf13', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N1e95216ff0634faaa3261a13c07a3491').
-rdf('N1f927a058a94442c84e2ca16bd64f675', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N3e40f61038e34140850fde1efb85c91d', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N0d9b14f1a5fd47bd92cfc660b649f23c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ncf2bc6b813e84ae6b082d0bea8be5d5c').
-rdf('N049020c918384bb8a161903ba0cdf548', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Nb82016f3b01d4e7c81a462c8148e760f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#United_Kingdom')).
-rdf('Nddf5a9e6d00b47ef88a73b8f7de873fd', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Strasbourg')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belarus'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N781b34bfb47244129c6b40f5457f037d').
-rdf('N659176ae95b847cf8b6e13462d47064f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ne07990bfbccc494b90d0d7e69deb141d').
-rdf('Na7e18d6ec3b4423aacce12e89be39f72', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Nfee16bcc88d749b094a5c89cab6940e1', resource('http://www.w3.org/2002/07/owl#distinctMembers'), 'Nd4527f22147a44de8af73e93dbabfb9e').
-rdf('N4a9c897e257049219b7a364a0db4eee9', resource('http://www.w3.org/2002/07/owl#complementOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUMember')).
-rdf('N96df123915184a05b7b80ee01523a692', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N7ec09134aee94f1bb72ca895bffa9397', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EurozoneMember'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N9b9c7e1b63ed4b42b3fef995a3266cf8').
-rdf('N837bad551fff4c4ca0756486d01587c9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N9b9f0a9f7aae4eb4b1ba978850b506c1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#United_Kingdom'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N328c8ce7180b489cae3a2a9312905803').
-rdf('N10b32b8c5dc54372b4151cfe9636383f', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('N106e183786ee4c80ab8f632764c2c280', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N9728d69412e541b5a16710c9c4656f8d').
-rdf('N10b32b8c5dc54372b4151cfe9636383f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasMember'), resource('http://www.w3.org/2002/07/owl#inverseOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('Ndb2a9ef2fffd446c969b9b0f4916a4b8', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Nd5aa2a131224463cbc3fa56d8b63b535').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Liechtenstein'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Ne13671b30e5d4d1bbc6f57af0795d615').
-rdf('N64031f3c99864b34a75a4c0605bc7034', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('N1fc49afe53cd4df1a92c98bbecc63ad8', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N1a4721618a3346b282c655a6dd4e3b1f', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#cityIn'), resource('http://www.w3.org/2000/01/rdf-schema#range'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy')).
-rdf('N2659c435ae3c4612abd8d7cbbd4e4279', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N1d1b3a3fe591487d921db942c905abdf', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N05db543f8e21452092bba805b2e025cb').
-rdf('N02b1f02867ed427aad4778459eca76fa', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Ne630e34537344e819dcb039842506295', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N68b74e46435b4a6298d444ec777d27b3').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kosovo'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia')).
-rdf('Nee335cd20f2e413b863856fd58437497', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N8c15366834bc4966846e65f325534f0a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N4acffa8250174573960fe6424792f32e').
-rdf('N21afd101ce184d0aa1489e854bbb1a02', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N961eb2bb85474a76a2056bcd67e723fc').
-rdf('N8c50a69d1065481ab0c9a7f05f2d85a7', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('N59f993f1647e49bf8aceea1f8942e3bc', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sweden'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Cyprus'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Nfdfcef2b76a9481f96ecbf4457aa2ef4', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'Na2ab7e01675b46e186b7f7f512c36e06').
-rdf('N1fc15504e1964e339017d84cf92f8fd8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N4fe5161cfa5c48fc88798f881c2640c8').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea')).
-rdf('N23bbb743210a41ff8fd3a329cf53c532', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nc03046ce93a044d9a3ff584e42fbf5ea').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nd9cc3beeb64c43978bc8e5c410ad5719').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Iceland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Nb59e2775eae34524919303a567e0b999', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nd08b92bb04974a42a557c54151b010ff', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Nfda607c778fa4794840ff9b1d754f1fb', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N68a2ec7faadd41fd82cea37e90442738').
-rdf('N3b57adee5b054b6791627d6417bba684', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Luxembourg')).
-rdf('N1f927a058a94442c84e2ca16bd64f675', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#locatedOn')).
-rdf('Nd4527f22147a44de8af73e93dbabfb9e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Adriatic_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia')).
-rdf('N961eb2bb85474a76a2056bcd67e723fc', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N659176ae95b847cf8b6e13462d47064f').
-rdf('N036a9ffcef414a65b75216cdd016980d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nad243fe4ef7d495c9c7c4df3e636bf93').
-rdf('Ne6ab23a7d79c4e8baffb23b25337d191', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N76b68061c63d44e299d29b48cf4176f5').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Cyprus'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N05db543f8e21452092bba805b2e025cb', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nec4de0aa965c4239b02db32c67aab49a', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#LandlockedEUMember'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Ned6c2ae9b66b45faa8361889c67b1fe2', resource('http://www.w3.org/2002/07/owl#hasValue'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Black_Sea')).
-rdf('Nb3646709baa54b5ea9d6596293516dbc', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N4f7b288eaaf54fb08e921806d8cd6baa').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Malta'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#cityInOrganization'), resource('http://www.w3.org/2000/01/rdf-schema#domain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#City')).
-rdf('N44aee63417394badaaf698c0d18b7d3b', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('N051a39bdbcf74fc4b1a7485e0272f079', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N3fbf660639f24f3590586d3fefa450a5').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#DoublyLandlockedCountry'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'N4eef4581ee534bf0a945ca2344a5fb6d').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Black_Sea'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N85b5404c51a84b93b4e7da1af8a19814', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Ne4ea864c7e05419c83e1fd00963b75d9').
-rdf('N3b57adee5b054b6791627d6417bba684', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N3287abe9c5124717b23f2dbe614ff04f').
-rdf('N2a0b9e3ef7e6462181bd5cca87e10929', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Andorra')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N49c1aadb1a75419dbed61f62b59e1046', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N87576747331444f7bd9fb1c95ba731d9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#DoublyLandlockedCountry'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nadbc01f79c7940d4986e885a6ae53707', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N41237f91411b4ba2b96508752c9a7410').
-rdf('Nb61bd1ebff064c9dae8d2ba76b78e338', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N0fe22429b028412b8622118777d2c52b').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_Denmark'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nf2c560162dac4f4aafbad3c109f16573', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nbcc5959a5493483c8173c76f4db6d3b5').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Iceland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean')).
-rdf('N5097d252473f4e689aba200e7f0967d2', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Ndd0707168ea341b68578e275c95e3724').
-rdf('N23bbb743210a41ff8fd3a329cf53c532', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Albania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#LandlockedEUMember'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'Nfdfcef2b76a9481f96ecbf4457aa2ef4').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Estonia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia')).
-rdf('N36d6d95bcb8441f1b4ab13437d177669', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Nd7da029a5e4248fa92699780e65d8aa1').
-rdf('Nbdde3fe71e30489a9c288a94faf90d3a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Czech_Republic'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N7d822d49656d49d38594253dfa7a5ec1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N6d3c0a56e91b4e4197e28d5eb831ce70', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N7e3caa7aa0314b7694ecc7e2cacf4851', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Nf3ffe3b2fac449eeb702367a761085c1').
-rdf('N4cbec48348c34ecda226a50bd704a3d4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nc10f909dce744505b13602c795f8edd0', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N136de460caa24102b0cc9c4427af05c4').
-rdf('N0a4348cb9ef640c7a36e4b34ba6d20e9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N049020c918384bb8a161903ba0cdf548', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N15c3dd7afc1c44d0a8ce5635834b12e9').
-rdf('N372b78803b6244d3baab9dd872891126', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Turkey'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nf8af4a889a0d49f8a1b80655b369783e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Luxembourg'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Switzerland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N721a267c3c3e43c7811f9b27ddd0ff2b').
-rdf('N6fead07bfaa646fdba8fc6f25bedb764', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Nbbfb923b03ac4a8c9f132cf2b4026f68').
-rdf('N0c085e6cf53b4cb4b8a83982c8f32847', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N4f5a21e47ab145c6b70d7167a929627b').
-rdf('N42f3d08534e9409ebb8beaf77a452bc6', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N781b34bfb47244129c6b40f5457f037d', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('Ne13222e001fa4626ac89c96f9493efe4', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'N61d6d9eef0a2470287191fc5c7b76ce0').
-rdf('N6fbdf28fb4454d07a2e9f20978978f60', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N61d6d9eef0a2470287191fc5c7b76ce0', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N8bf4f550b4ad41859fd9a938f0a23a60').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania')).
-rdf('Ne6ab23a7d79c4e8baffb23b25337d191', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Montenegro'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N903d095eebf94fa1a76c686a0752cf8d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nbdde3fe71e30489a9c288a94faf90d3a').
-rdf('N84cac1383e9a48f187c7155cab9e2c7b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nd5e6ce295df8483e8a013aee35036d23').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.w3.org/2000/01/rdf-schema#range'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasMember'), resource('http://www.w3.org/2000/01/rdf-schema#range'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Ned6c2ae9b66b45faa8361889c67b1fe2', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Island_Country'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Macedonia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N4ab3f544f40142a08d2cf2c616f4b7f5').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N4f5a21e47ab145c6b70d7167a929627b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N9b9f0a9f7aae4eb4b1ba978850b506c1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Nbc8923181591444abb3c94d3f9b57f5d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N01629dead4c24520a171483d5a4acf57', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Na1d39b3c510e4aac82a11c937ed7dea3').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#TransContinentalCountry'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N4f5a21e47ab145c6b70d7167a929627b', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('N3697c55d84db4a55866fa3878458e6d6', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Black_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.w3.org/2000/01/rdf-schema#range'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Luxembourg'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Ne457a4d44774448895427b5876822f73').
-rdf('Nf5dc9f5fa89045bc9fe2c11c63708869', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nb9798748c33b41b9af1720f76b522744', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Montenegro'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N8e5c7feb928a4652b82f8ef467e2125d').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ireland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#SchengenMember'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'Nf339b7a739ac44bf9b46f60fc062209d').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Turkey')).
-rdf('N65db95a8a5f9482bb5cb38ef73af6bbf', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N37cd178da89240b7bbe10ca28e9b0407', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nd3ecc11e32c74e4cade70698531c95fe').
-rdf('N3a47e66df0994c0689abbfd5adc1a989', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N34fa00fc352b434a9ffba807daef5c5c').
-rdf('N1e95216ff0634faaa3261a13c07a3491', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Ne9906f6679c543e68b794b2a1ff26806', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#SchengenNotEU'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Monaco'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ukraine'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nec4de0aa965c4239b02db32c67aab49a').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bosnia_and_Herzegovina'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N1fc49afe53cd4df1a92c98bbecc63ad8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Montenegro'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia')).
-rdf('N67730f848ae54e8abd01c793765ece92', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#locatedOn')).
-rdf('N67730f848ae54e8abd01c793765ece92', resource('http://www.w3.org/2002/07/owl#hasValue'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Europe')).
-rdf('N1a4721618a3346b282c655a6dd4e3b1f', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('Na42d4ef6738142b18b12ac34b261dba5', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany')).
-rdf('Nd9fc161ee63a49a6baae291d8eea4dc9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N7d822d49656d49d38594253dfa7a5ec1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N3bab10ad92bc497cb3bdf2d6f5509570').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Andorra'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain')).
-rdf('N64031f3c99864b34a75a4c0605bc7034', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('N16a571e41d63415c8f8ee91132ebb948', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N1d1b3a3fe591487d921db942c905abdf', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N721a267c3c3e43c7811f9b27ddd0ff2b', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('Nd895e65fae5f42ea927316eeacb0ae80', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N6907040101c944ad8e5ccedbd0029eff', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Czech_Republic')).
-rdf('N106e183786ee4c80ab8f632764c2c280', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Switzerland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Vatican_City'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N80a8a7bbb82f4f9390f731215897678e').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Albania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Macedonia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Monaco'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N1fc49afe53cd4df1a92c98bbecc63ad8').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Montenegro'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia')).
-rdf('N44aee63417394badaaf698c0d18b7d3b', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('N80edd5d462d54a57acc49d1254c61bcc', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N68ee22eaf7c34ad8890a76cda67bfa0e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Na61398cfd00c46179d09c3e4adbff8b9').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Nf3ffe3b2fac449eeb702367a761085c1', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Nd11037e3e6fa4a25badf76fcf1eee9be').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain')).
-rdf('N136de460caa24102b0cc9c4427af05c4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nb3c0b29842c5427ca5b6f163d382d278').
-rdf('Ne5dad1887b984d30be42d74e71e530fa', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Nab2c4d4fac1d4a42adda6f433f5d3ebb', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N1deb1c54808f412f8272690c19761be0').
-rdf('N9799002a1af244e6a30088d39efdcb86', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Amsterdam'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Nc0bce419539f4db9a35728e5b7fa279a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N01629dead4c24520a171483d5a4acf57').
-rdf('Nbd293154c42a4d65844eaf43d4f5e4ec', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N80a8a7bbb82f4f9390f731215897678e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N86de7fa4655c4dddaa4b94728d7e2b54', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sweden'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Istanbul'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N87576747331444f7bd9fb1c95ba731d9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N9b77ad7a39924d5fb5ea5ee33a5afc75', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N6c88b447d6994f35b3f9a72bd5faa8ee').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nec4de0aa965c4239b02db32c67aab49a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N69651027851c4250969437665ac724f8', resource('http://www.w3.org/2002/07/owl#hasValue'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Black_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N03cd33dd575d42e0b7fbf9d501d6d7ea').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Czech_Republic')).
-rdf('N2995b1aad5844b43b7c66ca9e97aa5d9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nd7da029a5e4248fa92699780e65d8aa1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N24329a65ea5841a2bfe74f74dda72d76', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('N8de45417662f4d61a4a9b125bf86ad84', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N69651027851c4250969437665ac724f8').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Vatican_City')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Switzerland')).
-rdf('N80a8a7bbb82f4f9390f731215897678e', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders')).
-rdf('N694b260cc23e4a0db5a781138c695789', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#cityInOrganization'), resource('http://www.w3.org/2002/07/owl#propertyChainAxiom'), 'N37cd178da89240b7bbe10ca28e9b0407').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Norway'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#United_Kingdom'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Finland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N49c1aadb1a75419dbed61f62b59e1046', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nfd8ef617003e45cd9a0a07704c689775', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nbcc8f83366f848f68d75868d22d24aac').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EurozoneMember'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'Nbd293154c42a4d65844eaf43d4f5e4ec').
-rdf('Ne49a3f60e8ea4afa82dcd558f310945c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N07846915646248379b6db085732357a8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N627d20005cfd42ed87e054a1e423d02c').
-rdf('Ncf1eb746925149b18c22676cca5c9b95', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('N008c72e30d1b4fc2bbb3bedfa17f1e21', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Iceland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Island_Country')).
-rdf('N25ebfdf2c12e413eb0f72cf50078cc6b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N783d8409784f45cab4b6b5a420bbb647').
-rdf('Nc0bce419539f4db9a35728e5b7fa279a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Nd11037e3e6fa4a25badf76fcf1eee9be', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Na2262717af6d487c96e44d7b5c37f3c8').
-rdf('N84eb68ac354f4d30869b32f021400e80', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N6c88b447d6994f35b3f9a72bd5faa8ee', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N7ef828f5f0e74d5da2d2ef74a5eefaea', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N25ebfdf2c12e413eb0f72cf50078cc6b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nb9f15904b49e42c08f87225f7b5776ae').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#LandlockedCountry'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Nc8c37ea7c5e040df8fb36625296acfef', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nfd8ef617003e45cd9a0a07704c689775').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Finland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Norway')).
-rdf('Na63b9399303b4646b024984cde8f3135', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N5d3906dccfed4510ad5b1d04ad4325eb').
-rdf('Na2cef92b39dd4785bdef9a9a01ea0a97', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Finland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N03cd33dd575d42e0b7fbf9d501d6d7ea', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N49c1aadb1a75419dbed61f62b59e1046').
-rdf('N80a8a7bbb82f4f9390f731215897678e', resource('http://www.w3.org/2002/07/owl#qualifiedCardinality'), literal('1')).
-rdf('N02a823a73ed94d6f8c0e4cd28cf45edf', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ireland')).
-rdf('Nfb7a8f1235e040739eb98b8e7cda97b7', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NorthernCoastCountry'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), 'N67730f848ae54e8abd01c793765ece92').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia')).
-rdf('N6ace18b789f14e3983805339965077f3', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Strasbourg'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#ObjectProperty')).
-rdf('N294efd82dd424f5da278b93b71e512d1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nbc8923181591444abb3c94d3f9b57f5d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Nb5bd6dc6cf3147a0adac02ab02549d40', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N10b32b8c5dc54372b4151cfe9636383f', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands')).
-rdf('Ne66d2cc18d8c47bcaa7767d5707add1a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N28bfca1a8d144b469a62ad12984a54e9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Macedonia')).
-rdf('Na50d51d4707e42e08ebbcab9024fdce5', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N0a4348cb9ef640c7a36e4b34ba6d20e9').
-rdf('Na26b1917c9fb495b90bf978868f1a297', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nf7aaf838d8e44080b726c5879b702d48').
-rdf('Na778e11a704e4a86af8fc5c1b58ef3f6', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania')).
-rdf('Nfb1478a27ee348e8bfcf4050e055ddc3', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N6d3c0a56e91b4e4197e28d5eb831ce70').
-rdf('N6523107bf96040e39cfe18731629c0b7', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Ne28e411f7c144a8ebbb49b177c2acde7').
-rdf('N54d142f72e654f3580ea7b27822b27dd', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Malta')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belarus'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N177cc392f3dd4b65858ff59ab5de9117', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Amsterdam')).
-rdf('N71360c91e6e447a5ba4abc34f7b9ff1e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N3e40f61038e34140850fde1efb85c91d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Ncc0145959b74404e9f0df73a325ee6e1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nf4f9934dc92d4581a2063278b2ead32e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Czech_Republic'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Istanbul'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#cityIn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Turkey')).
-rdf('N8a55d706d66f4ca09b9fc85c1302c04d', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Andorra'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Ncf1eb746925149b18c22676cca5c9b95').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Czech_Republic'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N0acc05583e034076a7db3b334bdb31a1', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Liechtenstein'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N5fa04bf040ea407f9cf803a3f15589bc').
-rdf('N77d7068ca879485fa21cf92e68c4a717', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N2995b1aad5844b43b7c66ca9e97aa5d9', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N4e13d692141143af964adadf1b1ce1ad').
-rdf('Nc03046ce93a044d9a3ff584e42fbf5ea', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Switzerland')).
-rdf('N1a4721618a3346b282c655a6dd4e3b1f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nd60520028f6d432893f6c118c729eea0', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N4dc9012a385e40928419fee0f5f75884').
-rdf('Nab2c4d4fac1d4a42adda6f433f5d3ebb', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N9119b1ad7b3441e1840339fe183c8e73', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N832a056dc20b4067b7191d5ed410fb11').
-rdf('N8e5c7feb928a4652b82f8ef467e2125d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N44a50816dbfc462cad0efe1816eefd45', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Nd7da157f2dc5469fb7f1fba1a6e374fb').
-rdf('Nbfa908bf10654eafa254448203efb2a1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Cyprus'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Nfb9b3b9a8f084beca6ca366dd8b2f2bf', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N47e32b111fd3413db392eea24ffb339b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Neeb618b2d61c45f5b11dd0c7d4aa9c7c', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUExternalBorderCountry'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N6d3c0a56e91b4e4197e28d5eb831ce70', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N2b54e3fdb3734ceca8b9448150d9bcbf').
-rdf('N1ed53649e5ba4cd69991aa673bdf6816', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'Nebcdbd6960804f20a32b267b993ee319').
-rdf('N90ac006150de4551850579d8d5231404', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ne630e34537344e819dcb039842506295').
-rdf('N46a9efb9c6dd496698d27073d4d70e63', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N80cc6b346f834d828d5e4f1d8f13ca02', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Nfb1478a27ee348e8bfcf4050e055ddc3', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N2833099e21d8473695620c48836af858', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ne66d2cc18d8c47bcaa7767d5707add1a').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Portugal'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N0464671bd4c6405aa4c28a2ae26d5dae', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nf1b08f4e5c5548a19ee9006914b72df6').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Na4d2f789e873413ca1608fc8a9f96e18', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N45bea3a778774036b4361395d601e862').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Estonia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N1966ea32eb7641a09a78f87e63e9a919', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N25ebfdf2c12e413eb0f72cf50078cc6b').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('Nb3c0b29842c5427ca5b6f163d382d278', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Nd9fc161ee63a49a6baae291d8eea4dc9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N02b1f02867ed427aad4778459eca76fa', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N8bf4f550b4ad41859fd9a938f0a23a60', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'Ncf2ae0ec03994f71ae1e2273d7fa9e92').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#LandlockedEUMember'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Nce14d75676124694aab50d64d559fb06', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nfee16bcc88d749b094a5c89cab6940e1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#AllDifferent')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Malta'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N68a2ec7faadd41fd82cea37e90442738', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N008c72e30d1b4fc2bbb3bedfa17f1e21', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Ncb119b7f0fc940e4ad380f1c9acf60c7', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany')).
-rdf('N4eef4581ee534bf0a945ca2344a5fb6d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N0464671bd4c6405aa4c28a2ae26d5dae', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Ndb5c2612ba5941a1bac4d25a05af94a7', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Na2cef92b39dd4785bdef9a9a01ea0a97', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nf15d694c769947fa9c4abc6fd03fe233', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N0464671bd4c6405aa4c28a2ae26d5dae').
-rdf('Na09b1f7b9d9d4bceaeda9f10ec45fe3c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Luxembourg'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Nb14ced53f652407a93c65ee326fda580', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N1b81751e4df04007b3319143a8ad60b9').
-rdf('Nfb7a8f1235e040739eb98b8e7cda97b7', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Na50d51d4707e42e08ebbcab9024fdce5', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N84a4ed0d31384af39a6fba4b364cd235', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N83047fe3e09249e9a8ed29449ecd3791').
-rdf('Nb82016f3b01d4e7c81a462c8148e760f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ndc53586a60e741549e6469e2e5a9e29a').
-rdf('Na26b1917c9fb495b90bf978868f1a297', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Portugal')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Malta'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N6ace18b789f14e3983805339965077f3').
-rdf('N039c789c4cd347daa0f96ca5c9592d83', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#cityIn'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#ObjectProperty')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Adriatic_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Norway'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea')).
-rdf('N77d7068ca879485fa21cf92e68c4a717', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Ne81a647a2e4746b8b3a0935ae9173c1f').
-rdf('N46ec9676899e45228c8efc263fead9c7', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Asia')).
-rdf('Ne81a647a2e4746b8b3a0935ae9173c1f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N37cd178da89240b7bbe10ca28e9b0407', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#cityIn')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Norway'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N1d1b3a3fe591487d921db942c905abdf').
-rdf('Ne49a3f60e8ea4afa82dcd558f310945c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N68a6e1b6568d4fb4b664f93a9cb328c6').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Vatican_City'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_Denmark'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N1f927a058a94442c84e2ca16bd64f675', resource('http://www.w3.org/2002/07/owl#minQualifiedCardinality'), literal('2')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N039c789c4cd347daa0f96ca5c9592d83', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('N10cb01669caa4971a8265a355bfabe25', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Na3616f1d2978401f878390c26d4d1531', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N83047fe3e09249e9a8ed29449ecd3791', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kosovo'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nfb7a8f1235e040739eb98b8e7cda97b7').
-rdf('N5a9b7ce445dd49bfbdfcefdbc76b0b5a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium')).
-rdf('N4bdf4b8838c24edc9230c83d0422111f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N039c789c4cd347daa0f96ca5c9592d83', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#LandlockedCountry')).
-rdf('Nd5fdf22bcdcd49c2aff7e9665596b330', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nba1d3de9018741d7b02d4b3c8a49ac92', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Albania'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#TransContinentalCountry'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'N59ac29b088f44ec59c1cae4409b4046c').
-rdf('N7ceb84f7e7d24c559eb3fc8ca2c194c4', resource('http://www.w3.org/2002/07/owl#complementOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUMember')).
-rdf('Ne4edd5f3e9384d3aa65b9141931765d0', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N1ed53649e5ba4cd69991aa673bdf6816').
-rdf('Nd85a029d9619474382cfa992bf34a509', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ndb38fb7b37f34c0aaf16dbc0f7a8b254').
-rdf('Nc8c37ea7c5e040df8fb36625296acfef', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bosnia_and_Herzegovina')).
-rdf('N994b7d7424254d35abfabd1efda01847', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N1f927a058a94442c84e2ca16bd64f675', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Continent')).
-rdf('Nfdfcef2b76a9481f96ecbf4457aa2ef4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N1966ea32eb7641a09a78f87e63e9a919', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#LandlockedCountry')).
-rdf('Nc49a698a24c94c73a29401c8c3a622fa', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Nfda607c778fa4794840ff9b1d754f1fb').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#TransContinentalCountry'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N6d540f33935a4dedb4bc6c0aa01227fe', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N10b32b8c5dc54372b4151cfe9636383f', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('Na6e8b36bf8c547238644c86d5f1cbe95', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N008c72e30d1b4fc2bbb3bedfa17f1e21').
-rdf('Nb9f15904b49e42c08f87225f7b5776ae', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia')).
-rdf('N7e3caa7aa0314b7694ecc7e2cacf4851', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Ndb38fb7b37f34c0aaf16dbc0f7a8b254', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ne3c5f027dcec48afbdfb251f12c6ba1b').
-rdf('N64031f3c99864b34a75a4c0605bc7034', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N8c15366834bc4966846e65f325534f0a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Ne13671b30e5d4d1bbc6f57af0795d615', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders')).
-rdf('N3c2919fceab64594a4cfb69be8ae7342', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nb82016f3b01d4e7c81a462c8148e760f').
-rdf('N15c3dd7afc1c44d0a8ce5635834b12e9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N83117c68351f4bd3aeae71bafc323040').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Norway'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Adriatic_Sea')).
-rdf('N84cac1383e9a48f187c7155cab9e2c7b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Albania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belarus'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania')).
-rdf('Ne457a4d44774448895427b5876822f73', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N131ab6212af94034816268750191f09d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N3e40f61038e34140850fde1efb85c91d', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Asia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Monaco'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N8a8d0954cd07405cb5390fe664352c67', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Ndb38fb7b37f34c0aaf16dbc0f7a8b254', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Moldova')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N8c50a69d1065481ab0c9a7f05f2d85a7', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('N8e5c7feb928a4652b82f8ef467e2125d', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N106e183786ee4c80ab8f632764c2c280').
-rdf('N3697c55d84db4a55866fa3878458e6d6', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Nb59e2775eae34524919303a567e0b999').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bosnia_and_Herzegovina'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Nb61bd1ebff064c9dae8d2ba76b78e338', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('Ne13671b30e5d4d1bbc6f57af0795d615', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N84eb68ac354f4d30869b32f021400e80', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'Ne5dad1887b984d30be42d74e71e530fa').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Necec20c536c24f1ba51cdd287ecbe497').
-rdf('N328c8ce7180b489cae3a2a9312905803', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Nd5fdf22bcdcd49c2aff7e9665596b330').
-rdf('N5211e4f10063486090cc54ed70c03dcc', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N694b260cc23e4a0db5a781138c695789', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Ne49a3f60e8ea4afa82dcd558f310945c').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Albania'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N5ba46b8112924eb19364e1b4d96d9a08').
-rdf('Nc117b9c636bf4ccfa73ed8ae47757df4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N0d9b14f1a5fd47bd92cfc660b649f23c').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Ne9906f6679c543e68b794b2a1ff26806', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Macedonia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Ne28e411f7c144a8ebbb49b177c2acde7', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nba13827cf57747b5a77d76f2234a5786', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#United_Kingdom'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N54d142f72e654f3580ea7b27822b27dd', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nd85a029d9619474382cfa992bf34a509').
-rdf('N57a1b66123c841bc89f772719e51abd8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia')).
-rdf('Nf339b7a739ac44bf9b46f60fc062209d', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'Na50d51d4707e42e08ebbcab9024fdce5').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Switzerland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N94f6c5d448ec494281f31a3c60c67848', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Ne3c5f027dcec48afbdfb251f12c6ba1b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Monaco')).
-rdf('Nd22280adbf7046cdac2b1b46184ac92b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Na778e11a704e4a86af8fc5c1b58ef3f6').
-rdf('Na2262717af6d487c96e44d7b5c37f3c8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N6d540f33935a4dedb4bc6c0aa01227fe', resource('http://www.w3.org/2002/07/owl#qualifiedCardinality'), literal('1')).
-rdf('Nb9798748c33b41b9af1720f76b522744', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N1ebf016758c04751899927dad0384546').
-rdf('Nb99bcd5ce27e49c799f8ce9ee71ad2e9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Nfa329b3e1b5c45a18ff529bf8b92da96', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#LandlockedCountry')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia')).
-rdf('N46ec9676899e45228c8efc263fead9c7', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N2833099e21d8473695620c48836af858').
-rdf('N5179effbf3f24c66bb80dd6b4dc4ff4d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Vatican_City'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N3debe5c912514271a577683e71c9af54').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Finland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Nffebd0c3b91a4adcbf30cc5cd0eaa830', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('Nf6fb8d0d6677471587d5c96a8df0da28', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N1bf5de0691c44622ac6c43c8ca8ca4be').
-rdf('N24329a65ea5841a2bfe74f74dda72d76', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('Nd2cc527d900446a49184c65f7b32a0e5', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N294efd82dd424f5da278b93b71e512d1', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bosnia_and_Herzegovina'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasMember'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#ObjectProperty')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sweden'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N47e32b111fd3413db392eea24ffb339b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N44aee63417394badaaf698c0d18b7d3b').
-rdf('N227b353b52c744cab427c4431e1eca86', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Na2ab7e01675b46e186b7f7f512c36e06', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nfa329b3e1b5c45a18ff529bf8b92da96').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ukraine'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Black_Sea')).
-rdf('N1a113396138145278fc6f469de604c1d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N8bf4f550b4ad41859fd9a938f0a23a60', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N68ee22eaf7c34ad8890a76cda67bfa0e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Andorra'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France')).
-rdf('Nebcdbd6960804f20a32b267b993ee319', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N65a7a9840a194bb0ab3ac57b03dcb090', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N68ee22eaf7c34ad8890a76cda67bfa0e').
-rdf('Na63b9399303b4646b024984cde8f3135', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N01629dead4c24520a171483d5a4acf57', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N03cd33dd575d42e0b7fbf9d501d6d7ea', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N4cbec48348c34ecda226a50bd704a3d4', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N544e93d624a3461194599eb3e73aeb7e').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece')).
-rdf('N2a0b9e3ef7e6462181bd5cca87e10929', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N46ec9676899e45228c8efc263fead9c7').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Na6db81fea03d4e1e9c38bc8bea82d859', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Europe')).
-rdf('N21afd101ce184d0aa1489e854bbb1a02', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#cityInOrganization'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#ObjectProperty')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bosnia_and_Herzegovina'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia')).
-rdf('Nba1d3de9018741d7b02d4b3c8a49ac92', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Ndc53586a60e741549e6469e2e5a9e29a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Ne630e34537344e819dcb039842506295', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Switzerland')).
-rdf('N8e5c7feb928a4652b82f8ef467e2125d', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N9728d69412e541b5a16710c9c4656f8d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Adriatic_Sea'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Nfb9b3b9a8f084beca6ca366dd8b2f2bf', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('Ne069b4e8df334567b1bb842f7b09acb8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NorthernCoastCountry'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N1fc15504e1964e339017d84cf92f8fd8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#SchengenNotEU'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'Nfd625bc07869496ab1edd7c5f997c527').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sweden'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Nf475ddf0766d44729b32f9a446a43fbc', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nc49a698a24c94c73a29401c8c3a622fa', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belarus'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N1a4721618a3346b282c655a6dd4e3b1f').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Iceland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUExternalBorderCountry'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nc5fe2bd4ba984d5bbd816f65dc6d1780', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N6907040101c944ad8e5ccedbd0029eff').
-rdf('Ne81a647a2e4746b8b3a0935ae9173c1f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nd11037e3e6fa4a25badf76fcf1eee9be', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N2659c435ae3c4612abd8d7cbbd4e4279', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'N8c15366834bc4966846e65f325534f0a').
-rdf('N8ff4a13f36534770a6f90d426c369b4c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Nbbfdbd21b5604efdbc758a75679c0632', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Black_Sea')).
-rdf('N08f7da3069914f3eaffa0d7614d65470', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Nd08b92bb04974a42a557c54151b010ff', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N8d0fb93975a74dd58b771845a522a18b').
-rdf('N2eb1f9da884b42f0b4e44ca457d5b226', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.w3.org/2000/01/rdf-schema#domain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Nebcdbd6960804f20a32b267b993ee319', resource('http://www.w3.org/2002/07/owl#someValuesFrom'), 'N2659c435ae3c4612abd8d7cbbd4e4279').
-rdf('N64031f3c99864b34a75a4c0605bc7034', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N721a267c3c3e43c7811f9b27ddd0ff2b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N721a267c3c3e43c7811f9b27ddd0ff2b', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('Nb20e6ad817e4428ab763fe985fa9fd97', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nab2c4d4fac1d4a42adda6f433f5d3ebb', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ireland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Ncf3ab63ffd7d46818dfbc4059e17061c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Albania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Montenegro')).
-rdf('N65db95a8a5f9482bb5cb38ef73af6bbf', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N84a4ed0d31384af39a6fba4b364cd235').
-rdf('N44aee63417394badaaf698c0d18b7d3b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N3e40f61038e34140850fde1efb85c91d', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('N83117c68351f4bd3aeae71bafc323040', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Ne66d2cc18d8c47bcaa7767d5707add1a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N372b78803b6244d3baab9dd872891126').
-rdf('Nb253e26c4dc14f58a40bf7d70bed8b65', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'Nd895e65fae5f42ea927316eeacb0ae80').
-rdf('N24329a65ea5841a2bfe74f74dda72d76', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N4fe5161cfa5c48fc88798f881c2640c8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N53957dacd3d94887adf85acbd8b604ed', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#San_Marino')).
-rdf('Ne25924878ecb4c70a9c6f789971924ac', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France')).
-rdf('N466720a452d849068b55979a04217df4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Na416d6b20ea64411a728df23ff2b3c7a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Nd7da157f2dc5469fb7f1fba1a6e374fb', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ne069b4e8df334567b1bb842f7b09acb8').
-rdf('N49a413dc29974d288e79a7eee0cfca72', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N627d20005cfd42ed87e054a1e423d02c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Czech_Republic'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_Denmark'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N008c72e30d1b4fc2bbb3bedfa17f1e21', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('Ne5dad1887b984d30be42d74e71e530fa', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N46a9efb9c6dd496698d27073d4d70e63').
-rdf('N8a55d706d66f4ca09b9fc85c1302c04d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Andorra'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N3526a4de7a394efe82ad7624c0833649').
-rdf('N6fead07bfaa646fdba8fc6f25bedb764', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N903d095eebf94fa1a76c686a0752cf8d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Montenegro')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Nb99bcd5ce27e49c799f8ce9ee71ad2e9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nbdde3fe71e30489a9c288a94faf90d3a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N52d2ab967e094570a1e1c9ff947f8624').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N96df123915184a05b7b80ee01523a692', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'N6a4e9dbb584a4635926542f8db8b7a70').
-rdf('Nb9f15904b49e42c08f87225f7b5776ae', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N039c789c4cd347daa0f96ca5c9592d83').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Portugal'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Na778e11a704e4a86af8fc5c1b58ef3f6', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nd02e46d632de4b6f8b03eabfb6aee4e6').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N189d718612bf456bb2665fff148ee76c').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belarus'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N42f3d08534e9409ebb8beaf77a452bc6').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belarus'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N0fe22429b028412b8622118777d2c52b', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Nd08b92bb04974a42a557c54151b010ff').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Estonia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Ncf1eb746925149b18c22676cca5c9b95', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Moldova'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ukraine')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Switzerland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Ne9906f6679c543e68b794b2a1ff26806').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Iceland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nfb1478a27ee348e8bfcf4050e055ddc3').
-rdf('Ncf1eb746925149b18c22676cca5c9b95', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('N52d2ab967e094570a1e1c9ff947f8624', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Macedonia')).
-rdf('N94f6c5d448ec494281f31a3c60c67848', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Estonia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nb61bd1ebff064c9dae8d2ba76b78e338').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUMember'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N7e3caa7aa0314b7694ecc7e2cacf4851', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('Nffebd0c3b91a4adcbf30cc5cd0eaa830', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('Ned6c2ae9b66b45faa8361889c67b1fe2', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N07846915646248379b6db085732357a8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Nd2cc527d900446a49184c65f7b32a0e5', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Ne13222e001fa4626ac89c96f9493efe4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Ndb58cebc832844d8a63b86ff1c109c14', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N6faca5f7f0b1412ebc8a3f7e528397b2').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Adriatic_Sea')).
-rdf('N6d540f33935a4dedb4bc6c0aa01227fe', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N90ac006150de4551850579d8d5231404', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sweden')).
-rdf('Ne9906f6679c543e68b794b2a1ff26806', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N1a113396138145278fc6f469de604c1d').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Vatican_City'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N3e40f61038e34140850fde1efb85c91d').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Amsterdam'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#City')).
-rdf('Nd9cc3beeb64c43978bc8e5c410ad5719', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Ndb2a9ef2fffd446c969b9b0f4916a4b8').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Na63b9399303b4646b024984cde8f3135', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N3526a4de7a394efe82ad7624c0833649', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('N627d20005cfd42ed87e054a1e423d02c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nebede2fcefb343af9b6224217e9beb71').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#ObjectProperty')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Istanbul'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#City')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kosovo'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N10b32b8c5dc54372b4151cfe9636383f').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Malta'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Nf475ddf0766d44729b32f9a446a43fbc', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'N214e50c1e1194274a0a6298028c5c387').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Vatican_City'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nb3646709baa54b5ea9d6596293516dbc').
-rdf('Nbfa908bf10654eafa254448203efb2a1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nc806a0ddefd8457ea8f25589fce5ae8c').
-rdf('Ncc037478765f4327a66f86d2d7e69b17', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belarus')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Switzerland')).
-rdf('N3d566c9de4a045bc9b3b019f17b4533f', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N77d7068ca879485fa21cf92e68c4a717').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Portugal'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N4e13d692141143af964adadf1b1ce1ad', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Albania'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N544e93d624a3461194599eb3e73aeb7e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#United_Kingdom'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Estonia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Nfda62f860f2747619c2e54db4e31e2fd', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Finland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EnclaveCountry'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia')).
-rdf('Nad243fe4ef7d495c9c7c4df3e636bf93', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N0a4348cb9ef640c7a36e4b34ba6d20e9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N994b7d7424254d35abfabd1efda01847').
-rdf('Nf7aaf838d8e44080b726c5879b702d48', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Ncc0145959b74404e9f0df73a325ee6e1', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#SymmetricProperty')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#locatedOn'), resource('http://www.w3.org/2000/01/rdf-schema#domain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Nb61bd1ebff064c9dae8d2ba76b78e338', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N9b9c7e1b63ed4b42b3fef995a3266cf8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N7e3caa7aa0314b7694ecc7e2cacf4851').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Albania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kosovo')).
-rdf('N80cc6b346f834d828d5e4f1d8f13ca02', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'Ne9c1bc4d190249aca9f270aa56887cc3').
-rdf('N64b464c48ee04a86a338f309468bf61d', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Ndc6c046127bc48619b1ed709b5b642e7').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUNotNATO'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea')).
-rdf('N8846b378384b41b497f52d8f856418fa', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N548196a273f0469d974d2ee4b7af81ad').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Liechtenstein')).
-rdf('Ne28e411f7c144a8ebbb49b177c2acde7', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('Nd18dd89f86d947b88781aaa3cb751344', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N80cc6b346f834d828d5e4f1d8f13ca02').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#BlackSeaCountry'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'N131ab6212af94034816268750191f09d').
-rdf('Nbcc5959a5493483c8173c76f4db6d3b5', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N54d142f72e654f3580ea7b27822b27dd').
-rdf('N548196a273f0469d974d2ee4b7af81ad', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland')).
-rdf('Naba5331fa1274f69837c861db7731f57', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Strasbourg'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#City')).
-rdf('N9b9c7e1b63ed4b42b3fef995a3266cf8', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Nab9ff99a6b4a4bf6b22fa26e1b07a99e').
-rdf('N40f15c2a9e24433789fb368387b73aab', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'Nab213aee65c0415393271ffb5b759ec4').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Czech_Republic'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nee335cd20f2e413b863856fd58437497').
-rdf('N8c50a69d1065481ab0c9a7f05f2d85a7', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N6faca5f7f0b1412ebc8a3f7e528397b2', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N0c6bde144afb457ab6efbf61625ef142', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N8ff4a13f36534770a6f90d426c369b4c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N051a39bdbcf74fc4b1a7485e0272f079', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Ne457a4d44774448895427b5876822f73', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N4dc9012a385e40928419fee0f5f75884', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary')).
-rdf('Nfd8ef617003e45cd9a0a07704c689775', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_Denmark'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea')).
-rdf('N24329a65ea5841a2bfe74f74dda72d76', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Nbbfb923b03ac4a8c9f132cf2b4026f68', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Na26b1917c9fb495b90bf978868f1a297').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Ontology')).
-rdf('N3bab10ad92bc497cb3bdf2d6f5509570', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders')).
-rdf('Ndc6c046127bc48619b1ed709b5b642e7', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N046b663e5aab4c9491377917549db7b4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Nf339b7a739ac44bf9b46f60fc062209d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N008c72e30d1b4fc2bbb3bedfa17f1e21', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nc10f909dce744505b13602c795f8edd0', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Moldova'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#San_Marino'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N5fa04bf040ea407f9cf803a3f15589bc', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('N2b54e3fdb3734ceca8b9448150d9bcbf', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#CoastalCountry'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nb20e6ad817e4428ab763fe985fa9fd97', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N87576747331444f7bd9fb1c95ba731d9').
-rdf('N8846b378384b41b497f52d8f856418fa', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Norway')).
-rdf('N4fe5161cfa5c48fc88798f881c2640c8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N5211e4f10063486090cc54ed70c03dcc', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Ndb58cebc832844d8a63b86ff1c109c14').
-rdf('N3bab10ad92bc497cb3bdf2d6f5509570', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ukraine')).
-rdf('N61d6d9eef0a2470287191fc5c7b76ce0', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUMember')).
-rdf('N3239deb8338c47ff9dbe0877721b055f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Na63b9399303b4646b024984cde8f3135', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N5d3906dccfed4510ad5b1d04ad4325eb', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean')).
-rdf('Ne29baead274946e5b415b9b3a4000077', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N2b54e3fdb3734ceca8b9448150d9bcbf', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N9b9f0a9f7aae4eb4b1ba978850b506c1').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belarus'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland')).
-rdf('N45bea3a778774036b4361395d601e862', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('N6faca5f7f0b1412ebc8a3f7e528397b2', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N95435424ada84789859a067ff28a4e1a').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N3c0fd1bdd85e49de83eebd6cf7f971a6', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ukraine'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#locatedOn'), resource('http://www.w3.org/2000/01/rdf-schema#range'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Continent')).
-rdf('N46a9efb9c6dd496698d27073d4d70e63', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N3239deb8338c47ff9dbe0877721b055f').
-rdf('N83269c91c6574dde9553bf272e641dc3', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N818b3f83e3f34e4c8d8d1ccaa7a0a182').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ukraine')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea')).
-rdf('N99ed465169a147fda3698ca0a568db16', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Finland')).
-rdf('N547bc17a6045495b98a8c5958ed2f71a', resource('http://www.w3.org/2002/07/owl#members'), 'Nb14ced53f652407a93c65ee326fda580').
-rdf('Necec20c536c24f1ba51cdd287ecbe497', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N99ed465169a147fda3698ca0a568db16', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ne25924878ecb4c70a9c6f789971924ac').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N41237f91411b4ba2b96508752c9a7410', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#SchengenMember'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N3a47e66df0994c0689abbfd5adc1a989', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N994b7d7424254d35abfabd1efda01847', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N76b68061c63d44e299d29b48cf4176f5', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N3bab10ad92bc497cb3bdf2d6f5509570', resource('http://www.w3.org/2002/07/owl#qualifiedCardinality'), literal('1')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Ne5898a8f85dd40b5bc620b9995a3d553', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Turkey'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea')).
-rdf('Nad243fe4ef7d495c9c7c4df3e636bf93', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N4a9c897e257049219b7a364a0db4eee9').
-rdf('N57e1497b6cc7447f947d8f737afd4d67', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Luxembourg'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Ne35a126de3004a95a2599dbb2a515694', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nd60520028f6d432893f6c118c729eea0').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belarus'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ukraine')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Luxembourg'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nb3646709baa54b5ea9d6596293516dbc', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N8c50a69d1065481ab0c9a7f05f2d85a7', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N83117c68351f4bd3aeae71bafc323040', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Na7e18d6ec3b4423aacce12e89be39f72').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Portugal'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nb594a654c7c1445eb8ec3c40eeaa033e').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Iceland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Nd5e6ce295df8483e8a013aee35036d23', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_Denmark')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Turkey'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Black_Sea')).
-rdf('N337edc12f8b442b2a9e1344f7e2d0c55', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N372b78803b6244d3baab9dd872891126', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ncc037478765f4327a66f86d2d7e69b17').
-rdf('Na2262717af6d487c96e44d7b5c37f3c8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ne29baead274946e5b415b9b3a4000077').
-rdf('N810394954a6149e5b7f95eb59f3233f1', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N7ceb84f7e7d24c559eb3fc8ca2c194c4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nc49a698a24c94c73a29401c8c3a622fa', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nb253e26c4dc14f58a40bf7d70bed8b65', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Macedonia')).
-rdf('Ndd0707168ea341b68578e275c95e3724', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N294efd82dd424f5da278b93b71e512d1', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N337edc12f8b442b2a9e1344f7e2d0c55').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Asia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Continent')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ireland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Greece'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N4dc9012a385e40928419fee0f5f75884', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EnclaveCountry'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'Nbd6cdc2df90e4b6da562745b4b50d468').
-rdf('N131ab6212af94034816268750191f09d', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'N837bad551fff4c4ca0756486d01587c9').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#San_Marino'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nd3c1725f708943a39a617d0ed6391cf3').
-rdf('N2eb1f9da884b42f0b4e44ca457d5b226', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N21afd101ce184d0aa1489e854bbb1a02').
-rdf('Nd02e46d632de4b6f8b03eabfb6aee4e6', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia')).
-rdf('N42f3d08534e9409ebb8beaf77a452bc6', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('N7e3ce6b68b404e599bd44157b62bdb3e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N046b663e5aab4c9491377917549db7b4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N5fa04bf040ea407f9cf803a3f15589bc', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('Nbcc8f83366f848f68d75868d22d24aac', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia')).
-rdf('Nddf5a9e6d00b47ef88a73b8f7de873fd', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N90ac006150de4551850579d8d5231404').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany')).
-rdf('Nd7da157f2dc5469fb7f1fba1a6e374fb', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Ndd9735072e324ad49669437dd1679784').
-rdf('Nb594a654c7c1445eb8ec3c40eeaa033e', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('Nffebd0c3b91a4adcbf30cc5cd0eaa830', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N6907040101c944ad8e5ccedbd0029eff', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nf4f9934dc92d4581a2063278b2ead32e').
-rdf('N6c88b447d6994f35b3f9a72bd5faa8ee', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Nebede2fcefb343af9b6224217e9beb71', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bosnia_and_Herzegovina'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Montenegro')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Albania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Ndb58cebc832844d8a63b86ff1c109c14', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N34fa00fc352b434a9ffba807daef5c5c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Nfd625bc07869496ab1edd7c5f997c527', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nf7aaf838d8e44080b726c5879b702d48', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N71360c91e6e447a5ba4abc34f7b9ff1e').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Malta'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Nfd625bc07869496ab1edd7c5f997c527', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'N036a9ffcef414a65b75216cdd016980d').
-rdf('N0acc05583e034076a7db3b334bdb31a1', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('N85b5404c51a84b93b4e7da1af8a19814', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Na09b1f7b9d9d4bceaeda9f10ec45fe3c').
-rdf('Nd3c1725f708943a39a617d0ed6391cf3', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N028af037acd548d1b98cd9f59dc7e0eb', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ndb5c2612ba5941a1bac4d25a05af94a7').
-rdf('N95435424ada84789859a067ff28a4e1a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N7dbff45f83df47caa49b78c9a042d9fd').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N59ac29b088f44ec59c1cae4409b4046c', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'N5e186caa8ef245dabecbdeaf60d10014').
-rdf('Nfa65cd60fa554537a0583bfe2f797555', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N65a7a9840a194bb0ab3ac57b03dcb090').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Portugal'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N6a4e9dbb584a4635926542f8db8b7a70', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N6d540f33935a4dedb4bc6c0aa01227fe', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N3debe5c912514271a577683e71c9af54', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('Nd9cc3beeb64c43978bc8e5c410ad5719', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Estonia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N4a9c897e257049219b7a364a0db4eee9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Ne4edd5f3e9384d3aa65b9141931765d0', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUMember')).
-rdf('Ndb5c2612ba5941a1bac4d25a05af94a7', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Finland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N9799002a1af244e6a30088d39efdcb86').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUMember'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N03cd33dd575d42e0b7fbf9d501d6d7ea', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Nfa65cd60fa554537a0583bfe2f797555').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#DoublyLandlockedCountry'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Macedonia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia')).
-rdf('Nc6926e3d039042a4ad9bd2cbc8a5165f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N051a39bdbcf74fc4b1a7485e0272f079').
-rdf('N1ebf016758c04751899927dad0384546', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nf8af4a889a0d49f8a1b80655b369783e').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.w3.org/2000/01/rdf-schema#range'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('N08f7da3069914f3eaffa0d7614d65470', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N68928bdaaec740898d900f971eaedf13').
-rdf('N3526a4de7a394efe82ad7624c0833649', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('Na6e8b36bf8c547238644c86d5f1cbe95', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Ne4ea864c7e05419c83e1fd00963b75d9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N96226538bde74aaba4f6ee83893453a9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands')).
-rdf('Nd5aa2a131224463cbc3fa56d8b63b535', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N08f7da3069914f3eaffa0d7614d65470').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ireland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#United_Kingdom')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Nab9ff99a6b4a4bf6b22fa26e1b07a99e', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Ne6ab23a7d79c4e8baffb23b25337d191').
-rdf('N964d376247264b5ebe1b382d82b5a328', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N466720a452d849068b55979a04217df4').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ireland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EnclaveCountry'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea')).
-rdf('N3c0fd1bdd85e49de83eebd6cf7f971a6', resource('http://www.w3.org/2002/07/owl#someValuesFrom'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Luxembourg')).
-rdf('Nf8af4a889a0d49f8a1b80655b369783e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Ncf2bc6b813e84ae6b082d0bea8be5d5c', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N02a823a73ed94d6f8c0e4cd28cf45edf').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_Denmark'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N294efd82dd424f5da278b93b71e512d1').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Norway'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Ncc037478765f4327a66f86d2d7e69b17', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N5a9b7ce445dd49bfbdfcefdbc76b0b5a').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Finland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N7ef828f5f0e74d5da2d2ef74a5eefaea', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'Ne4edd5f3e9384d3aa65b9141931765d0').
-rdf('Nd3ecc11e32c74e4cade70698531c95fe', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Finland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Hungary'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Ne13671b30e5d4d1bbc6f57af0795d615', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Na42d4ef6738142b18b12ac34b261dba5').
-rdf('Nd5fdf22bcdcd49c2aff7e9665596b330', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Nb99bcd5ce27e49c799f8ce9ee71ad2e9').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Switzerland')).
-rdf('Ne07990bfbccc494b90d0d7e69deb141d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nddf5a9e6d00b47ef88a73b8f7de873fd').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#locatedOn'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#ObjectProperty')).
-rdf('N544e93d624a3461194599eb3e73aeb7e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nc0bce419539f4db9a35728e5b7fa279a').
-rdf('N4e17ae9b21f34cabb9595f4dae359d01', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Estonia')).
-rdf('Nab213aee65c0415393271ffb5b759ec4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N8cd4c37dce494a9c8059b0902e3cfac8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Liechtenstein')).
-rdf('N3e23d70d72394bf1a3889271fe21f470', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('Ndc53586a60e741549e6469e2e5a9e29a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Vatican_City')).
-rdf('Na3616f1d2978401f878390c26d4d1531', resource('http://www.w3.org/2002/07/owl#unionOf'), 'N8de45417662f4d61a4a9b125bf86ad84').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#San_Marino')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Continent'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N3fbf660639f24f3590586d3fefa450a5', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nd895e65fae5f42ea927316eeacb0ae80', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N7e3ce6b68b404e599bd44157b62bdb3e').
-rdf('N83269c91c6574dde9553bf272e641dc3', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.w3.org/2000/01/rdf-schema#domain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N95435424ada84789859a067ff28a4e1a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Luxembourg'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N64031f3c99864b34a75a4c0605bc7034').
-rdf('Ne069b4e8df334567b1bb842f7b09acb8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N7b9bdd84db324f4c955301cb99ef0d60').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Cyprus'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Nc49a698a24c94c73a29401c8c3a622fa').
-rdf('N721a267c3c3e43c7811f9b27ddd0ff2b', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N57a1b66123c841bc89f772719e51abd8', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N466720a452d849068b55979a04217df4', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Norway'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Atlantic_Ocean')).
-rdf('Nb3c0b29842c5427ca5b6f163d382d278', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nb20e6ad817e4428ab763fe985fa9fd97').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N83047fe3e09249e9a8ed29449ecd3791', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N9b77ad7a39924d5fb5ea5ee33a5afc75').
-rdf('Nee335cd20f2e413b863856fd58437497', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bosnia_and_Herzegovina'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Na63b9399303b4646b024984cde8f3135').
-rdf('Nfda62f860f2747619c2e54db4e31e2fd', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N964d376247264b5ebe1b382d82b5a328').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nd6aefe105cf5429ea4507a34921fa7ca', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N30f84a4f53354394a977614f48e0eabe', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf('N30f84a4f53354394a977614f48e0eabe', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUNotNATO'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Andorra'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Ncf2ae0ec03994f71ae1e2273d7fa9e92', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N028af037acd548d1b98cd9f59dc7e0eb', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Estonia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Latvia')).
-rdf('Ne4ea864c7e05419c83e1fd00963b75d9', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Nd2d4537bd79d4aaa87a00d164b72267f').
-rdf('N3bab10ad92bc497cb3bdf2d6f5509570', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N961eb2bb85474a76a2056bcd67e723fc', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sweden'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#MultiSeaCountry'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N2c11a5cd351f45f69e477f6f6a1a22ac', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ukraine')).
-rdf('N1a113396138145278fc6f469de604c1d', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Nd2cc527d900446a49184c65f7b32a0e5').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EUNotNATO'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'Ne13222e001fa4626ac89c96f9493efe4').
-rdf('N5dc91177e1b44551a8b09767f3640057', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N7ec09134aee94f1bb72ca895bffa9397').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Ncc0145959b74404e9f0df73a325ee6e1', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Nc10f909dce744505b13602c795f8edd0').
-rdf('Ne9c1bc4d190249aca9f270aa56887cc3', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N87d404c6afa446c3a53200fe8490f01d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nebede2fcefb343af9b6224217e9beb71', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Monaco')).
-rdf('Nd3c1725f708943a39a617d0ed6391cf3', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('Ne3c5f027dcec48afbdfb251f12c6ba1b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N903d095eebf94fa1a76c686a0752cf8d').
-rdf('N818b3f83e3f34e4c8d8d1ccaa7a0a182', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nba13827cf57747b5a77d76f2234a5786').
-rdf('Nfa65cd60fa554537a0583bfe2f797555', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('Nd7da029a5e4248fa92699780e65d8aa1', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N046b663e5aab4c9491377917549db7b4').
-rdf('N59f993f1647e49bf8aceea1f8942e3bc', resource('http://www.w3.org/2002/07/owl#oneOf'), 'Nbfa908bf10654eafa254448203efb2a1').
-rdf('N3239deb8338c47ff9dbe0877721b055f', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N832a056dc20b4067b7191d5ed410fb11', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N832a056dc20b4067b7191d5ed410fb11', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf('Nffebd0c3b91a4adcbf30cc5cd0eaa830', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Moldova'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#San_Marino'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N3e23d70d72394bf1a3889271fe21f470', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'Nce14d75676124694aab50d64d559fb06').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kosovo'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Macedonia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N3b60eab679554afea951e58e441ffa01', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N177cc392f3dd4b65858ff59ab5de9117').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#CoastalCountry'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Ncf1eb746925149b18c22676cca5c9b95', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N5d3906dccfed4510ad5b1d04ad4325eb', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N089ba505984246efa624f1da763e474b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N84cac1383e9a48f187c7155cab9e2c7b').
-rdf('N68a2ec7faadd41fd82cea37e90442738', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N57a1b66123c841bc89f772719e51abd8').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Europe'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('Nebcdbd6960804f20a32b267b993ee319', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N96226538bde74aaba4f6ee83893453a9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nadbc01f79c7940d4986e885a6ae53707').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Liechtenstein'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Switzerland')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#LandlockedCountry'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'N40f15c2a9e24433789fb368387b73aab').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Iceland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N0c085e6cf53b4cb4b8a83982c8f32847', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Liechtenstein'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Nb14ced53f652407a93c65ee326fda580', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#City')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Montenegro'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Adriatic_Sea')).
-rdf('Nf4f9934dc92d4581a2063278b2ead32e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N4e17ae9b21f34cabb9595f4dae359d01').
-rdf('N783d8409784f45cab4b6b5a420bbb647', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_Denmark'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Serbia')).
-rdf('Na61398cfd00c46179d09c3e4adbff8b9', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Albania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Adriatic_Sea')).
-rdf('N67730f848ae54e8abd01c793765ece92', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('N5b34ed4e2b364402a2a8496ad03aaa6b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N1f927a058a94442c84e2ca16bd64f675').
-rdf('N68a6e1b6568d4fb4b664f93a9cb328c6', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N6fbdf28fb4454d07a2e9f20978978f60', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Ne35a126de3004a95a2599dbb2a515694').
-rdf('Necec20c536c24f1ba51cdd287ecbe497', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N6ace18b789f14e3983805339965077f3', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N227b353b52c744cab427c4431e1eca86').
-rdf('Necec20c536c24f1ba51cdd287ecbe497', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N44a50816dbfc462cad0efe1816eefd45').
-rdf('N57e1497b6cc7447f947d8f737afd4d67', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N47e32b111fd3413db392eea24ffb339b').
-rdf('Nfa329b3e1b5c45a18ff529bf8b92da96', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Nc5fe2bd4ba984d5bbd816f65dc6d1780', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Cyprus')).
-rdf('N6a4e9dbb584a4635926542f8db8b7a70', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N3e23d70d72394bf1a3889271fe21f470').
-rdf('N4acffa8250174573960fe6424792f32e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), 'N7ceb84f7e7d24c559eb3fc8ca2c194c4').
-rdf('Na416d6b20ea64411a728df23ff2b3c7a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N28bfca1a8d144b469a62ad12984a54e9').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf('N7dbff45f83df47caa49b78c9a042d9fd', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N9799002a1af244e6a30088d39efdcb86', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'N5211e4f10063486090cc54ed70c03dcc').
-rdf('Na2cef92b39dd4785bdef9a9a01ea0a97', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ukraine'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#NamedIndividual')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Island_Country'), resource('http://www.w3.org/2000/01/rdf-schema#subClassOf'), 'N3c0fd1bdd85e49de83eebd6cf7f971a6').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('Neeb618b2d61c45f5b11dd0c7d4aa9c7c', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('N783d8409784f45cab4b6b5a420bbb647', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf('Nd5aa2a131224463cbc3fa56d8b63b535', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N3526a4de7a394efe82ad7624c0833649', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sweden'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Croatia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Strasbourg'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#cityIn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#France')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Belgium'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Moldova'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Na2cef92b39dd4785bdef9a9a01ea0a97').
-rdf('N87d404c6afa446c3a53200fe8490f01d', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N3a47e66df0994c0689abbfd5adc1a989').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'Ncc0145959b74404e9f0df73a325ee6e1').
-rdf('N9b77ad7a39924d5fb5ea5ee33a5afc75', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Turkey')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Bulgaria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Romania')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATOMember'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Turkey'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#locatedOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Asia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N8c50a69d1065481ab0c9a7f05f2d85a7').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATOMember'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'N84eb68ac354f4d30869b32f021400e80').
-rdf('N4e13d692141143af964adadf1b1ce1ad', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N5179effbf3f24c66bb80dd6b4dc4ff4d').
-rdf('N4acffa8250174573960fe6424792f32e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NorthernCoastCountry'), resource('http://www.w3.org/2002/07/owl#equivalentClass'), 'Nb253e26c4dc14f58a40bf7d70bed8b65').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Austria'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N1deb1c54808f412f8272690c19761be0', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nba13827cf57747b5a77d76f2234a5786', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Nab9ff99a6b4a4bf6b22fa26e1b07a99e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N0fe22429b028412b8622118777d2c52b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('N4ab3f544f40142a08d2cf2c616f4b7f5', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_Denmark'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N1deb1c54808f412f8272690c19761be0', resource('http://www.w3.org/2002/07/owl#oneOf'), 'N07846915646248379b6db085732357a8').
-rdf('N80edd5d462d54a57acc49d1254c61bcc', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N5b34ed4e2b364402a2a8496ad03aaa6b', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_the_Netherlands'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('N4bdf4b8838c24edc9230c83d0422111f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('N71360c91e6e447a5ba4abc34f7b9ff1e', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N0c6bde144afb457ab6efbf61625ef142', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('N10cb01669caa4971a8265a355bfabe25', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'Nc6926e3d039042a4ad9bd2cbc8a5165f').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#IrreflexiveProperty')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Italy'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N80edd5d462d54a57acc49d1254c61bcc').
-rdf('N1bf5de0691c44622ac6c43c8ca8ca4be', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Turkey'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#United_Kingdom'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Kingdom_of_Denmark'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('Ndc6c046127bc48619b1ed709b5b642e7', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N3cba5382e3e34254885960a1e06a878a').
-rdf('Ne35a126de3004a95a2599dbb2a515694', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Estonia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea')).
-rdf('Nb3646709baa54b5ea9d6596293516dbc', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland')).
-rdf('N3cba5382e3e34254885960a1e06a878a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Eurozone')).
-rdf('N80edd5d462d54a57acc49d1254c61bcc', resource('http://www.w3.org/2002/07/owl#allValuesFrom'), 'Ne5898a8f85dd40b5bc620b9995a3d553').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Adriatic_Sea'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('N86de7fa4655c4dddaa4b94728d7e2b54', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nba1d3de9018741d7b02d4b3c8a49ac92').
-rdf('N994b7d7424254d35abfabd1efda01847', resource('http://www.w3.org/2002/07/owl#hasValue'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N4e17ae9b21f34cabb9595f4dae359d01', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Na6db81fea03d4e1e9c38bc8bea82d859').
-rdf('Nf5dc9f5fa89045bc9fe2c11c63708869', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'Nbc8923181591444abb3c94d3f9b57f5d').
-rdf('Ne4ea864c7e05419c83e1fd00963b75d9', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N3d566c9de4a045bc9b3b019f17b4533f', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N5097d252473f4e689aba200e7f0967d2', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N64b464c48ee04a86a338f309468bf61d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Nee335cd20f2e413b863856fd58437497', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Sea')).
-rdf('N9b9c7e1b63ed4b42b3fef995a3266cf8', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N328c8ce7180b489cae3a2a9312905803', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('Nbbfb923b03ac4a8c9f132cf2b4026f68', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N52d2ab967e094570a1e1c9ff947f8624', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N2c11a5cd351f45f69e477f6f6a1a22ac').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ireland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf('N5fa04bf040ea407f9cf803a3f15589bc', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N1fc49afe53cd4df1a92c98bbecc63ad8', resource('http://www.w3.org/2002/07/owl#onClass'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Organization')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#ObjectProperty')).
-rdf('N3debe5c912514271a577683e71c9af54', resource('http://www.w3.org/2002/07/owl#maxQualifiedCardinality'), literal('0')).
-rdf('N68b74e46435b4a6298d444ec777d27b3', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N3c2919fceab64594a4cfb69be8ae7342').
-rdf('Ndd9735072e324ad49669437dd1679784', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N189d718612bf456bb2665fff148ee76c', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Poland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia')).
-rdf('N44a50816dbfc462cad0efe1816eefd45', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#BlackSeaCountry'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Class')).
-rdf('Ne29baead274946e5b415b9b3a4000077', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Nc6926e3d039042a4ad9bd2cbc8a5165f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country')).
-rdf('Ne07990bfbccc494b90d0d7e69deb141d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Spain')).
-rdf('Nd60520028f6d432893f6c118c729eea0', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Norway'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia')).
-rdf('Nd85a029d9619474382cfa992bf34a509', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Mediterranean_Sea')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Finland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Ireland'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), 'N5097d252473f4e689aba200e7f0967d2').
-rdf('N9728d69412e541b5a16710c9c4656f8d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Nb363a6860f824f749268efd377835f9d', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#nil')).
-rdf('Nbd293154c42a4d65844eaf43d4f5e4ec', resource('http://www.w3.org/2002/07/owl#intersectionOf'), 'Nd18dd89f86d947b88781aaa3cb751344').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovakia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N832a056dc20b4067b7191d5ed410fb11', resource('http://www.w3.org/2002/07/owl#hasValue'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#North_Sea')).
-rdf('N659176ae95b847cf8b6e13462d47064f', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Slovenia')).
-rdf('Nd9cc3beeb64c43978bc8e5c410ad5719', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf')).
-rdf('N02a823a73ed94d6f8c0e4cd28cf45edf', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N089ba505984246efa624f1da763e474b').
-rdf('N3b60eab679554afea951e58e441ffa01', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#first'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Albania')).
-rdf('N8de45417662f4d61a4a9b125bf86ad84', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N9119b1ad7b3441e1840339fe183c8e73').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Lithuania'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Baltic_Sea')).
-rdf('N177cc392f3dd4b65858ff59ab5de9117', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#rest'), 'N2a0b9e3ef7e6462181bd5cca87e10929').
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#United_Kingdom'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#NATO')).
-rdf('N3526a4de7a394efe82ad7624c0833649', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#Restriction')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Switzerland'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Schengen_Area')).
-rdf('N49c1aadb1a75419dbed61f62b59e1046', resource('http://www.w3.org/2002/07/owl#onProperty'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Germany'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#memberOf'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#EU')).
-rdf(resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Russia'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#hasCoastOn'), resource('http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Black_Sea')).
-rdf('N547bc17a6045495b98a8c5958ed2f71a', resource('http://www.w3.org/1999/02/22-rdf-syntax-ns#type'), resource('http://www.w3.org/2002/07/owl#AllDisjointClasses')).
+% -----------------------------------------------------------------------------
+% 1. A-Box: Base Entities
+% -----------------------------------------------------------------------------
+
+% Continents
+continent(asia).
+continent(europe).
+
+% Seas & Oceans
+sea(adriatic_sea).
+sea(atlantic_ocean).
+sea(baltic_sea).
+sea(black_sea).
+sea(mediterranean_sea).
+sea(north_sea).
+
+% Organizations
+organization(eu).
+organization(eurozone).
+organization(nato).
+organization(schengen_area).
+
+% Countries
+country(albania).
+country(andorra).
+country(austria).
+country(belarus).
+country(belgium).
+country(bosnia_and_herzegovina).
+country(bulgaria).
+country(croatia).
+country(cyprus).
+country(czech_republic).
+country(estonia).
+country(finland).
+country(france).
+country(germany).
+country(greece).
+country(hungary).
+country(iceland).
+country(ireland).
+country(italy).
+country(kingdom_of_denmark).
+country(kingdom_of_the_netherlands).
+country(kosovo).
+country(latvia).
+country(liechtenstein).
+country(lithuania).
+country(luxembourg).
+country(malta).
+country(moldova).
+country(monaco).
+country(montenegro).
+country(north_macedonia).
+country(norway).
+country(poland).
+country(portugal).
+country(romania).
+country(russia).
+country(san_marino).
+country(serbia).
+country(slovakia).
+country(slovenia).
+country(spain).
+country(sweden).
+country(switzerland).
+country(turkey).
+country(ukraine).
+country(united_kingdom).
+country(vatican_city).
+
+% Cities
+city(amsterdam).
+city(istanbul).
+city(strasbourg).
+
+% Island Countries
+island_country_fact(cyprus).
+island_country_fact(iceland).
+island_country_fact(malta).
+
+% -----------------------------------------------------------------------------
+% 2. A-Box: Base Relational Facts
+% -----------------------------------------------------------------------------
+
+borders_fact(albania, greece).
+borders_fact(albania, kosovo).
+borders_fact(albania, montenegro).
+borders_fact(albania, north_macedonia).
+borders_fact(andorra, france).
+borders_fact(andorra, spain).
+borders_fact(austria, czech_republic).
+borders_fact(austria, germany).
+borders_fact(austria, hungary).
+borders_fact(austria, italy).
+borders_fact(austria, liechtenstein).
+borders_fact(austria, slovakia).
+borders_fact(austria, slovenia).
+borders_fact(austria, switzerland).
+borders_fact(belarus, latvia).
+borders_fact(belarus, lithuania).
+borders_fact(belarus, poland).
+borders_fact(belarus, russia).
+borders_fact(belarus, ukraine).
+borders_fact(belgium, france).
+borders_fact(belgium, germany).
+borders_fact(belgium, kingdom_of_the_netherlands).
+borders_fact(belgium, luxembourg).
+borders_fact(bosnia_and_herzegovina, croatia).
+borders_fact(bosnia_and_herzegovina, montenegro).
+borders_fact(bosnia_and_herzegovina, serbia).
+borders_fact(bulgaria, greece).
+borders_fact(bulgaria, north_macedonia).
+borders_fact(bulgaria, romania).
+borders_fact(bulgaria, serbia).
+borders_fact(bulgaria, turkey).
+borders_fact(croatia, hungary).
+borders_fact(croatia, montenegro).
+borders_fact(croatia, serbia).
+borders_fact(croatia, slovenia).
+borders_fact(czech_republic, germany).
+borders_fact(czech_republic, poland).
+borders_fact(czech_republic, slovakia).
+borders_fact(estonia, latvia).
+borders_fact(estonia, russia).
+borders_fact(finland, norway).
+borders_fact(finland, russia).
+borders_fact(finland, sweden).
+borders_fact(france, germany).
+borders_fact(france, italy).
+borders_fact(france, luxembourg).
+borders_fact(france, monaco).
+borders_fact(france, spain).
+borders_fact(france, switzerland).
+borders_fact(germany, kingdom_of_the_netherlands).
+borders_fact(germany, luxembourg).
+borders_fact(germany, poland).
+borders_fact(germany, switzerland).
+borders_fact(greece, north_macedonia).
+borders_fact(greece, turkey).
+borders_fact(hungary, romania).
+borders_fact(hungary, serbia).
+borders_fact(hungary, slovakia).
+borders_fact(hungary, slovenia).
+borders_fact(hungary, ukraine).
+borders_fact(ireland, united_kingdom).
+borders_fact(italy, san_marino).
+borders_fact(italy, slovenia).
+borders_fact(italy, switzerland).
+borders_fact(italy, vatican_city).
+borders_fact(kingdom_of_denmark, germany).
+borders_fact(kosovo, montenegro).
+borders_fact(kosovo, north_macedonia).
+borders_fact(kosovo, serbia).
+borders_fact(latvia, lithuania).
+borders_fact(latvia, russia).
+borders_fact(liechtenstein, switzerland).
+borders_fact(lithuania, poland).
+borders_fact(lithuania, russia).
+borders_fact(moldova, romania).
+borders_fact(moldova, ukraine).
+borders_fact(montenegro, serbia).
+borders_fact(north_macedonia, serbia).
+borders_fact(norway, russia).
+borders_fact(norway, sweden).
+borders_fact(poland, russia).
+borders_fact(poland, slovakia).
+borders_fact(poland, ukraine).
+borders_fact(romania, serbia).
+borders_fact(romania, ukraine).
+borders_fact(russia, ukraine).
+borders_fact(slovakia, ukraine).
+borders_fact(spain, portugal).
+
+city_in(amsterdam, kingdom_of_the_netherlands).
+city_in(istanbul, turkey).
+city_in(strasbourg, france).
+
+has_coast_on(albania, adriatic_sea).
+has_coast_on(albania, mediterranean_sea).
+has_coast_on(belgium, north_sea).
+has_coast_on(bosnia_and_herzegovina, adriatic_sea).
+has_coast_on(bulgaria, black_sea).
+has_coast_on(croatia, adriatic_sea).
+has_coast_on(cyprus, mediterranean_sea).
+has_coast_on(estonia, baltic_sea).
+has_coast_on(finland, baltic_sea).
+has_coast_on(france, atlantic_ocean).
+has_coast_on(france, mediterranean_sea).
+has_coast_on(france, north_sea).
+has_coast_on(germany, baltic_sea).
+has_coast_on(germany, north_sea).
+has_coast_on(greece, mediterranean_sea).
+has_coast_on(iceland, atlantic_ocean).
+has_coast_on(ireland, atlantic_ocean).
+has_coast_on(italy, adriatic_sea).
+has_coast_on(italy, mediterranean_sea).
+has_coast_on(kingdom_of_denmark, baltic_sea).
+has_coast_on(kingdom_of_denmark, north_sea).
+has_coast_on(kingdom_of_the_netherlands, north_sea).
+has_coast_on(latvia, baltic_sea).
+has_coast_on(lithuania, baltic_sea).
+has_coast_on(malta, mediterranean_sea).
+has_coast_on(monaco, mediterranean_sea).
+has_coast_on(montenegro, adriatic_sea).
+has_coast_on(norway, atlantic_ocean).
+has_coast_on(norway, north_sea).
+has_coast_on(poland, baltic_sea).
+has_coast_on(portugal, atlantic_ocean).
+has_coast_on(romania, black_sea).
+has_coast_on(russia, baltic_sea).
+has_coast_on(russia, black_sea).
+has_coast_on(slovenia, adriatic_sea).
+has_coast_on(spain, atlantic_ocean).
+has_coast_on(spain, mediterranean_sea).
+has_coast_on(sweden, baltic_sea).
+has_coast_on(turkey, black_sea).
+has_coast_on(turkey, mediterranean_sea).
+has_coast_on(ukraine, black_sea).
+has_coast_on(united_kingdom, atlantic_ocean).
+has_coast_on(united_kingdom, north_sea).
+
+located_on_fact(russia, asia).
+located_on_fact(turkey, asia).
+
+member_of(albania, nato).
+member_of(austria, eu).
+member_of(austria, eurozone).
+member_of(austria, schengen_area).
+member_of(belgium, eu).
+member_of(belgium, eurozone).
+member_of(belgium, nato).
+member_of(belgium, schengen_area).
+member_of(bulgaria, eu).
+member_of(bulgaria, eurozone).
+member_of(bulgaria, nato).
+member_of(bulgaria, schengen_area).
+member_of(croatia, eu).
+member_of(croatia, eurozone).
+member_of(croatia, nato).
+member_of(croatia, schengen_area).
+member_of(cyprus, eu).
+member_of(cyprus, eurozone).
+member_of(czech_republic, eu).
+member_of(czech_republic, nato).
+member_of(czech_republic, schengen_area).
+member_of(estonia, eu).
+member_of(estonia, eurozone).
+member_of(estonia, nato).
+member_of(estonia, schengen_area).
+member_of(finland, eu).
+member_of(finland, eurozone).
+member_of(finland, nato).
+member_of(finland, schengen_area).
+member_of(france, eu).
+member_of(france, eurozone).
+member_of(france, nato).
+member_of(france, schengen_area).
+member_of(germany, eu).
+member_of(germany, eurozone).
+member_of(germany, nato).
+member_of(germany, schengen_area).
+member_of(greece, eu).
+member_of(greece, eurozone).
+member_of(greece, nato).
+member_of(greece, schengen_area).
+member_of(hungary, eu).
+member_of(hungary, nato).
+member_of(hungary, schengen_area).
+member_of(iceland, nato).
+member_of(iceland, schengen_area).
+member_of(ireland, eu).
+member_of(ireland, eurozone).
+member_of(italy, eu).
+member_of(italy, eurozone).
+member_of(italy, nato).
+member_of(italy, schengen_area).
+member_of(kingdom_of_denmark, eu).
+member_of(kingdom_of_denmark, nato).
+member_of(kingdom_of_denmark, schengen_area).
+member_of(kingdom_of_the_netherlands, eu).
+member_of(kingdom_of_the_netherlands, eurozone).
+member_of(kingdom_of_the_netherlands, nato).
+member_of(kingdom_of_the_netherlands, schengen_area).
+member_of(latvia, eu).
+member_of(latvia, eurozone).
+member_of(latvia, nato).
+member_of(latvia, schengen_area).
+member_of(liechtenstein, schengen_area).
+member_of(lithuania, eu).
+member_of(lithuania, eurozone).
+member_of(lithuania, nato).
+member_of(lithuania, schengen_area).
+member_of(luxembourg, eu).
+member_of(luxembourg, eurozone).
+member_of(luxembourg, nato).
+member_of(luxembourg, schengen_area).
+member_of(malta, eu).
+member_of(malta, eurozone).
+member_of(malta, schengen_area).
+member_of(montenegro, nato).
+member_of(north_macedonia, nato).
+member_of(norway, nato).
+member_of(norway, schengen_area).
+member_of(poland, eu).
+member_of(poland, nato).
+member_of(poland, schengen_area).
+member_of(portugal, eu).
+member_of(portugal, eurozone).
+member_of(portugal, nato).
+member_of(portugal, schengen_area).
+member_of(romania, eu).
+member_of(romania, nato).
+member_of(romania, schengen_area).
+member_of(slovakia, eu).
+member_of(slovakia, eurozone).
+member_of(slovakia, nato).
+member_of(slovakia, schengen_area).
+member_of(slovenia, eu).
+member_of(slovenia, eurozone).
+member_of(slovenia, nato).
+member_of(slovenia, schengen_area).
+member_of(spain, eu).
+member_of(spain, eurozone).
+member_of(spain, nato).
+member_of(spain, schengen_area).
+member_of(sweden, eu).
+member_of(sweden, nato).
+member_of(sweden, schengen_area).
+member_of(switzerland, schengen_area).
+member_of(turkey, nato).
+member_of(united_kingdom, nato).
+
+% -----------------------------------------------------------------------------
+% 3. R-Box: Property Axioms
+% -----------------------------------------------------------------------------
+
+borders(X, Y) :- borders_fact(X, Y).
+borders(X, Y) :- borders_fact(Y, X).
+
+located_on(X, europe) :- country(X).
+located_on(X, C)      :- located_on_fact(X, C).
+
+has_member(Org, Country) :- member_of(Country, Org).
+
+city_in_organization(City, Org) :- city_in(City, Country), member_of(Country, Org).
+
+% -----------------------------------------------------------------------------
+% 4. T-Box: Defined Classes
+% -----------------------------------------------------------------------------
+
+black_sea_country(X) :- country(X), has_coast_on(X, black_sea).
+
+coastal_country(X) :- country(X), once(has_coast_on(X, _)).
+
+landlocked_country(X) :- country(X), \+ has_coast_on(X, _).
+
+doubly_landlocked_country(X) :-
+    landlocked_country(X),
+    once(borders(X, _)),
+    forall(borders(X, Y), landlocked_country(Y)).
+
+enclave_country(X) :-
+    landlocked_country(X),
+    findall(Y, borders(X, Y), Ys), sort(Ys, [_]).
+
+eu_member(X)       :- country(X), member_of(X, eu).
+nato_member(X)     :- country(X), member_of(X, nato).
+eurozone_member(X) :- country(X), member_of(X, eurozone).
+schengen_member(X) :- country(X), member_of(X, schengen_area).
+
+eu_not_nato(X) :- eu_member(X), \+ nato_member(X).
+
+schengen_not_eu(X) :- schengen_member(X), \+ eu_member(X).
+
+landlocked_eu_member(X) :- eu_member(X), landlocked_country(X).
+
+eu_external_border_country(X) :-
+    eu_member(X),
+    once((borders(X, Y), \+ eu_member(Y))).
+
+multi_sea_country(X) :-
+    country(X),
+    findall(S, has_coast_on(X, S), Ss), sort(Ss, [_, _|_]).
+
+northern_coast_country(X) :-
+    country(X),
+    once(( has_coast_on(X, baltic_sea) ; has_coast_on(X, north_sea) )).
+
+trans_continental_country(X) :-
+    country(X),
+    findall(C, located_on(X, C), Cs), sort(Cs, [_, _|_]).
+
+island_country(X) :- country(X), island_country_fact(X).
