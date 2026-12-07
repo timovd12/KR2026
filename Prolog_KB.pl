@@ -392,3 +392,30 @@ trans_continental_country(X) :-
     findall(C, located_on(X, C), Cs), sort(Cs, [_, _|_]).
 
 island_country(X) :- country(X), island_country_fact(X).
+
+% -----------------------------------------------------------------------------
+% 5. Competency question 9: overland routes through Schengen countries only
+% -----------------------------------------------------------------------------
+
+:- table schengen_route/2.
+
+schengen_route(X, Y) :-
+    schengen_member(X), borders(X, Y), schengen_member(Y).
+schengen_route(X, Y) :-
+    schengen_route(X, Z), borders(Z, Y), schengen_member(Y).
+
+% Returns the shortest route as a list of countries.
+schengen_path(From, To, Path) :-
+    schengen_member(From),
+    bfs([[From]], [From], To, Reversed),
+    reverse(Reversed, Path).
+
+bfs([[To|Rest]|_], _, To, [To|Rest]) :- !.
+bfs([[X|Rest]|Queue], Visited, To, Path) :-
+    findall([Y,X|Rest],
+            ( borders(X, Y), schengen_member(Y), \+ memberchk(Y, Visited) ),
+            Next),
+    findall(Y, member([Y|_], Next), New),
+    append(Visited, New, Visited1),
+    append(Queue, Next, Queue1),
+    bfs(Queue1, Visited1, To, Path).
