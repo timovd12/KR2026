@@ -92,6 +92,28 @@
     
 
 
+    <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB/isSchengen -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB/isSchengen">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/timo_/ontologies/2026/10/KB/schengenRoute -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB/schengenRoute">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <owl:propertyChainAxiom rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB/isSchengen"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#borders"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/timo_/ontologies/2026/10/KB/isSchengen"/>
+        </owl:propertyChainAxiom>
+    </owl:ObjectProperty>
+    
+
+
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
@@ -430,6 +452,12 @@
             </owl:Class>
         </owl:equivalentClass>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB#Country"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/timo_/ontologies/2026/10/KB/isSchengen"/>
+                <owl:hasSelf rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasSelf>
+            </owl:Restriction>
+        </rdfs:subClassOf>
     </owl:Class>
     
 
